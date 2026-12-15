@@ -49,15 +49,28 @@
   document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
   addEventListener('resize',function(){if(nav.classList.contains('open')&&header)nav.style.top=Math.max(0,header.getBoundingClientRect().bottom)+'px'});
 
+  // troca de página com transição: onde o navegador tem transição de navegação, a própria
+  // navegação anima (ver menu.css); nos outros, a página sai deslizando antes de trocar
+  var temTransicao='onpagereveal' in window;
+  var semMovimento=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function ir(href){
+    if(temTransicao||semMovimento){location.href=href;return}
+    document.documentElement.classList.add('cx-saindo');
+    setTimeout(function(){location.href=href},300);
+  }
+  addEventListener('pageshow',function(){document.documentElement.classList.remove('cx-saindo');fechar()});
+
   // o item da página atual volta ao começo dela, sem recarregar
   nav.addEventListener('click',function(e){
     var a=e.target.closest('a');if(!a)return;
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;
+    e.preventDefault();e.stopPropagation();
     if(a.getAttribute('data-pagina')===atual){
-      e.preventDefault();e.stopPropagation();fechar();
+      fechar();
       if(typeof window.cantinexInicioDaPagina==='function')window.cantinexInicioDaPagina();
       else window.scrollTo({top:0,behavior:'smooth'});
-    }else fechar();
+    }else ir(a.href);
   });
 
-  window.CantinexMenu={abrir:abrir,fechar:fechar};
+  window.CantinexMenu={abrir:abrir,fechar:fechar,ir:ir};
 })();

@@ -20,13 +20,15 @@ cantinex-analise-externa/
 ├── compartilhado/
 │   ├── tema.css               Cores do design system e tema escuro, usados por todas as páginas
 │   ├── menu.css               Aparência do menu do site e do botão "Menu"
-│   ├── menu.js                Menu do site (Início, Análise de Mercado, Público-Alvo) e botão de tema
+│   ├── menu.js                Menu do site (Início, Análise de Mercado, Público-Alvo), botão de tema e transição entre páginas
+│   ├── rolagem.js             Rolagem levemente desacelerada da roda do mouse
 │   └── img/ibmex.png          Logo IBMEX do cabeçalho
 ├── mercado/                   Análise de Mercado ("O que os dados dizem")
 │   ├── index.html             Estrutura da página
 │   ├── styles.css             Estilos da página
 │   ├── app.js                 Renderização, filtros, leitura, gráficos e recomendações
 │   ├── cards.js               Conteúdo: categorias, logos e artigos
+│   ├── entrada.js             Entrada animada dos cards e das logos
 │   └── assets/                Logos das fontes e recorte da foto de abertura
 └── publico-alvo/              Análise de Público-Alvo (Consumidores e Motivações de consumo)
     ├── index.html             Estrutura e textos da página
@@ -38,13 +40,19 @@ Para adicionar uma nova análise (por exemplo, Concorrentes):
 1. Crie uma pasta com o próprio `index.html`.
 2. No `<head>`, carregue `../compartilhado/tema.css` e `../compartilhado/menu.css` antes do CSS da página.
 3. Copie o cabeçalho de uma das análises (logo IBMEX e botão `id="mbtn"`).
-4. No fim do `<body>`, antes dos scripts da página, carregue `<script src="../compartilhado/menu.js" data-raiz="../" data-atual="nome-da-pasta"></script>`.
+4. No fim do `<body>`, antes dos scripts da página, carregue `<script src="../compartilhado/menu.js" data-raiz="../" data-atual="nome-da-pasta"></script>` e `<script src="../compartilhado/rolagem.js"></script>`.
 5. Em `compartilhado/menu.js`, inclua a análise na lista `PAGINAS`, e acrescente um cartão na página inicial.
 
 ## Navegação e tema
 - O cabeçalho de todas as páginas tem só a logo IBMEX (que leva à página inicial) e o botão "Menu".
 - O menu é o mesmo em todas as páginas: Início, Análise de Mercado e Público-Alvo, com a página atual destacada em dourado. Ele é montado por `compartilhado/menu.js`; clicar na página atual volta ao começo dela (no Público-Alvo, à abertura dividida).
 - A troca de tema claro/escuro fica dentro do menu, em "Aparência". A escolha é salva no navegador (`localStorage`, chave `cantinex-tema-v1`) e vale para o site inteiro.
+
+## Animações
+- **Troca de página:** a página atual sai deslizando para a direita e a nova entra pela esquerda. Usa as transições de navegação do navegador (`@view-transition`, em `compartilhado/menu.css`), disponíveis no Chrome, no Edge e no Safari recentes; nos demais navegadores, `menu.js` faz uma saída simples antes de trocar de página.
+- **Entrada da Análise de Mercado:** o título sobe, a foto aparece e os cards surgem em sequência; cada logo aparece só depois de carregada (`mercado/entrada.js` e o fim de `mercado/styles.css`). A animação se repete quando a grade é filtrada.
+- **Rolagem:** a roda do mouse rola um pouco mais devagar e com desaceleração suave (`compartilhado/rolagem.js`, ajustável em `VELOCIDADE` e `SUAVIDADE`). Toque, trackpad, teclado e áreas com rolagem própria continuam com o comportamento normal.
+- Tudo isso é desligado para quem ativou "reduzir movimento" no sistema.
 
 ## Análise de Mercado: cadastrar ou atualizar um artigo
 O conteúdo fica em `mercado/cards.js`. A página carrega esse arquivo diretamente: o que for alterado nele aparece no site.

@@ -305,3 +305,19 @@ button{font:inherit;color:inherit}
 .vtable tbody td:nth-child(2){font-weight:600;color:var(--num)}
 .vtable tbody tr:last-child th,.vtable tbody tr:last-child td{border-bottom:0}
 .vtable tbody th,.vtable thead th:first-child{position:sticky;left:0;background:var(--surface);z-index:1}
+
+/* Entrada da página: o texto sobe, a foto aparece e os cards surgem em sequência.
+   As imagens das fontes aparecem só depois de carregadas (classe .ok, aplicada por entrada.js). */
+@keyframes entra-texto{from{opacity:0;transform:translateY(18px)}}
+@keyframes entra-foto{from{opacity:0;transform:scale(1.04)}}
+@keyframes entra-card{from{opacity:0;transform:translateY(22px) scale(.94)}60%{opacity:1}}
+@keyframes entra-sec{from{opacity:0}}
+@media (prefers-reduced-motion:no-preference){
+  .hero h1{animation:entra-texto .8s cubic-bezier(.2,.7,.2,1) both}
+  .hero p{animation:entra-texto .8s .12s cubic-bezier(.2,.7,.2,1) both}
+  .hero-visual{animation:entra-foto 1.2s .1s ease both}
+  .sec-h,.filters{animation:entra-sec .6s .25s ease both}
+  main .card{animation:entra-card .65s cubic-bezier(.2,.9,.25,1.15) both;animation-delay:calc(.3s + var(--i,0) * 60ms)}
+  .source-logo img{opacity:0;transition:opacity .45s ease,transform .25s}
+  .source-logo img.ok{opacity:1}
+}

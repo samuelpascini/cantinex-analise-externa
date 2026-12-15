@@ -78,7 +78,6 @@ h1 span:nth-child(2){animation-delay:.12s;color:var(--gold)}
 .door:hover .split::before{inset:0 0 0 30%}
 
 .foot{max-width:1180px;width:100%;margin:0 auto;padding:1.4rem 24px 2rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--muted)}
-body.leaving .hero,body.leaving .doors,body.leaving .foot{opacity:0;transform:translateY(-12px);transition:opacity .35s ease,transform .35s ease}
 @media(max-width:620px){.hero{padding-inline:16px}.doors{padding-inline:16px;gap:14px}.door{min-height:19rem}.foot{padding-inline:16px}}
 </style>
 </head>
@@ -122,10 +121,10 @@ body.leaving .hero,body.leaving .doors,body.leaving .foot{opacity:0;transform:tr
 </footer>
 
 <script src="compartilhado/menu.js" data-raiz="" data-atual="inicio"></script>
+<script src="compartilhado/rolagem.js"></script>
 <script>
 {
 const THEME_KEY='cantinex-tema-v1';
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const icons={light:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg>',dark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20.8 14.1A9 9 0 0 1 9.9 3.2 9 9 0 1 0 20.8 14.1z"/></svg>'};
 function applyTheme(theme,save){document.documentElement.dataset.theme=theme;const dark=theme==='dark';
   document.querySelectorAll('.theme-toggle').forEach(b=>{b.setAttribute('aria-pressed',String(dark));b.setAttribute('aria-label',dark?'Ativar tema claro':'Ativar tema escuro');b.querySelector('.theme-icon').innerHTML=icons[dark?'light':'dark'];b.querySelector('.theme-label').textContent=dark?'Claro':'Escuro'});
@@ -138,9 +137,8 @@ const svg=document.querySelector('.waves');const w=1600,h=700;let d='';
 for(let k=0;k<22;k++){const y0=k*34-40;let p=`M0 ${y0}`;for(let x=0;x<=w;x+=50){const y=y0+Math.sin(x/190+k*.42)*28+Math.sin(x/61+k)*6;p+=` L${x} ${y.toFixed(1)}`}d+=`<path d="${p}"/>`}
 svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.setAttribute('preserveAspectRatio','none');svg.innerHTML=`<g fill="none" stroke="currentColor" stroke-width="1">${d}</g>`;
 
-/* saída suave ao escolher uma análise */
-document.querySelectorAll('a.door').forEach(a=>a.addEventListener('click',e=>{if(reduce||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();document.body.classList.add('leaving');setTimeout(()=>{location.href=a.href},320)}));
-addEventListener('pageshow',()=>document.body.classList.remove('leaving'));
+/* os cartões trocam de página com a mesma transição do menu (compartilhado/menu.js) */
+document.querySelectorAll('a.door').forEach(a=>a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.button||!window.CantinexMenu)return;e.preventDefault();window.CantinexMenu.ir(a.href)}));
 }
 </script>
 </body>
