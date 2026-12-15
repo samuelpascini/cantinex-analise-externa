@@ -2,7 +2,7 @@
 {
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const hero=$('#hero'),menu=$('#menu'),mbtn=$('#mbtn'),tip=$('#tip');
+const hero=$('#hero'),tip=$('#tip');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 /* tema: mesma chave e mesmo controle do site de Análise de Mercado */
@@ -112,8 +112,10 @@ document.addEventListener('click',e=>{const c=e.target.closest('[data-about-cur]
 addEventListener('keydown',e=>{if(e.key==='Escape')closeAbout()});
 
 /* menu sobreposto */
-function closeMenu(){menu.classList.remove('open');menu.inert=true;mbtn.setAttribute('aria-expanded','false')}
-mbtn.addEventListener('click',()=>{hide();const o=!menu.classList.contains('open');menu.classList.toggle('open',o);menu.inert=!o;mbtn.setAttribute('aria-expanded',String(o));if(o)$('a',menu).focus()});
+function closeMenu(){if(window.CantinexMenu)window.CantinexMenu.fechar()}
+$('#mbtn').addEventListener('click',hide);
+/* "Público-Alvo" no menu do site volta para a abertura dividida */
+window.cantinexInicioDaPagina=()=>{if(cur==='home')window.scrollTo({top:0,behavior:'smooth'});else home()};
 addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();hide()}});
 
 /* rótulos das tabelas empilhadas no celular */

@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../compartilhado/tema.css">
+<link rel="stylesheet" href="../compartilhado/menu.css">
 <link rel="stylesheet" href="publico-alvo.css">
 </head>
 <body>
@@ -15,12 +16,7 @@
 <header class="top" id="top">
   <div class="top-in">
     <a class="brand" href="../" title="Início do portal"><img src="../compartilhado/img/ibmex.png" alt=""> IBMEX <span>Projeto Cantinex</span></a>
-    <nav class="nav" aria-label="Análises do projeto">
-      <a href="../mercado/">Análise de Mercado</a>
-      <a href="./" aria-current="page" data-home>Público-Alvo</a>
-    </nav>
-    <button type="button" class="theme-toggle" aria-label="Ativar tema escuro" aria-pressed="false"><span class="theme-icon" aria-hidden="true"></span><span class="theme-label">Escuro</span></button>
-    <button class="mbtn" id="mbtn" aria-expanded="false" aria-controls="menu"><i></i><b>Menu</b></button>
+    <button type="button" class="mbtn" id="mbtn"><i></i><b>Menu</b></button>
   </div>
 </header>
 
@@ -406,15 +402,6 @@
   </div>
 </section>
 
-<nav class="menu" id="menu" aria-label="Menu" inert>
-  <svg class="lines" aria-hidden="true"></svg>
-  <a class="lg" href="#consumidores" data-open="consumidores">Consumidores</a>
-  <a class="lg" href="#motivacoes" data-open="motivacoes">Motivações de consumo</a>
-  <a class="sm" href="#" data-about-cur>Sobre a pesquisa</a>
-  <a class="sm" href="#" data-home>Início da análise</a>
-  <a class="sm" href="../mercado/">Análise de Mercado</a>
-  <a class="sm" href="../">Início do portal</a>
-</nav>
 <section class="about" id="about-consumidores" role="dialog" aria-modal="true" aria-labelledby="about-consumidores-t" inert>
   <div class="about-bar"><div><button type="button" data-close>Voltar ao relatório</button><span>Consumidores</span></div></div>
   <div class="about-in">
@@ -501,6 +488,7 @@
 </section>
 <div id="tip" role="tooltip" aria-hidden="true"></div>
 
+<script src="../compartilhado/menu.js" data-raiz="../" data-atual="publico-alvo"></script>
 <script src="publico-alvo.js"></script>
 </body>
 </html>

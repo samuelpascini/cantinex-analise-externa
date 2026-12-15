@@ -9,6 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <script>try{if(localStorage.getItem('cantinex-tema-v1')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
 <link rel="stylesheet" href="../compartilhado/tema.css">
+<link rel="stylesheet" href="../compartilhado/menu.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,11 +17,7 @@
 <header class="top">
   <div class="top-in">
     <a class="brand" href="../" title="Início do portal"><img src="../compartilhado/img/ibmex.png" alt="IBMEX"> IBMEX <span>Projeto Cantinex</span></a>
-    <nav class="nav" aria-label="Análises do projeto">
-      <a href="./" aria-current="page">Análise de Mercado</a>
-      <a href="../publico-alvo/">Público-Alvo</a>
-    </nav>
-    <button type="button" class="theme-toggle" aria-label="Ativar tema escuro" aria-pressed="false"><span class="theme-icon" aria-hidden="true"></span><span class="theme-label">Escuro</span></button>
+    <button type="button" class="mbtn" id="mbtn"><i></i><b>Menu</b></button>
   </div>
 </header>
 
@@ -54,7 +51,6 @@
   <div class="r-bar"><div class="r-bar-in">
     <button class="back" id="back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Voltar</button>
     <span class="brand"><img src="../compartilhado/img/ibmex.png" alt=""> <span>O que os dados dizem</span></span>
-    <button type="button" class="theme-toggle" aria-label="Ativar tema escuro" aria-pressed="false"><span class="theme-icon" aria-hidden="true"></span><span class="theme-label">Escuro</span></button>
   </div></div>
   <div class="r-in">
     <article class="r-main r-content" id="r-main"></article>
@@ -62,6 +58,7 @@
   </div>
 </div>
 
+<script src="../compartilhado/menu.js" data-raiz="../" data-atual="mercado"></script>
 <script src="cards.js"></script>
 <script src="app.js"></script>
 </body>

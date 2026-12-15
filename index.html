@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="compartilhado/tema.css">
+<link rel="stylesheet" href="compartilhado/menu.css">
 <style>
 /* Página inicial provisória do portal. Cores e tema escuro vêm de compartilhado/tema.css. */
 :root{--brand-navy:#00104C;--brand-gold:#BF9457;--e:cubic-bezier(.7,0,.2,1);--hh:56px}
@@ -23,12 +24,7 @@ a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;curso
 .top-in{max-width:1180px;margin:0 auto;padding:0 24px;height:var(--hh);display:flex;align-items:center;gap:22px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:.95rem;letter-spacing:-.01em}
 .brand img{width:26px;height:auto}.brand span{color:var(--muted);font-weight:400}
-.nav{display:flex;gap:22px;margin-left:auto;font-size:.88rem}
-.nav a{text-decoration:none;color:var(--muted);white-space:nowrap;transition:color .2s}
-.nav a:hover{color:var(--text)}
-.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:none;background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:7px 12px;font-size:.82rem;white-space:nowrap;transition:border-color .2s}
-.theme-toggle svg{width:18px;height:18px}.theme-toggle:hover{border-color:var(--gold)}
-@media(max-width:620px){:root{--hh:60px}.top-in{padding:0 14px;gap:12px}.brand span,.theme-label{display:none}.nav{gap:14px;font-size:.8rem}.nav .l{display:none}.theme-toggle{min-width:44px;min-height:44px;padding:8px}}
+@media(max-width:620px){:root{--hh:60px}.top-in{padding:0 14px;gap:12px}.brand span{display:none}}
 
 /* abertura */
 .hero{position:relative;overflow:hidden;padding:clamp(3rem,9vh,6rem) 24px clamp(2rem,5vh,3rem)}
@@ -90,11 +86,7 @@ body.leaving .hero,body.leaving .doors,body.leaving .foot{opacity:0;transform:tr
 <header class="top">
   <div class="top-in">
     <a class="brand" href="./"><img src="compartilhado/img/ibmex.png" alt=""> IBMEX <span>Projeto Cantinex</span></a>
-    <nav class="nav" aria-label="Análises do projeto">
-      <a href="mercado/"><span class="l">Análise de </span>Mercado</a>
-      <a href="publico-alvo/">Público-Alvo</a>
-    </nav>
-    <button type="button" class="theme-toggle" aria-label="Ativar tema escuro" aria-pressed="false"><span class="theme-icon" aria-hidden="true"></span><span class="theme-label">Escuro</span></button>
+    <button type="button" class="mbtn" id="mbtn"><i></i><b>Menu</b></button>
   </div>
 </header>
 
@@ -129,6 +121,7 @@ body.leaving .hero,body.leaving .doors,body.leaving .foot{opacity:0;transform:tr
   <span>Página inicial provisória</span>
 </footer>
 
+<script src="compartilhado/menu.js" data-raiz="" data-atual="inicio"></script>
 <script>
 {
 const THEME_KEY='cantinex-tema-v1';
@@ -146,7 +139,7 @@ for(let k=0;k<22;k++){const y0=k*34-40;let p=`M0 ${y0}`;for(let x=0;x<=w;x+=50){
 svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.setAttribute('preserveAspectRatio','none');svg.innerHTML=`<g fill="none" stroke="currentColor" stroke-width="1">${d}</g>`;
 
 /* saída suave ao escolher uma análise */
-document.querySelectorAll('a.door,.nav a').forEach(a=>a.addEventListener('click',e=>{if(reduce||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();document.body.classList.add('leaving');setTimeout(()=>{location.href=a.href},320)}));
+document.querySelectorAll('a.door').forEach(a=>a.addEventListener('click',e=>{if(reduce||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();document.body.classList.add('leaving');setTimeout(()=>{location.href=a.href},320)}));
 addEventListener('pageshow',()=>document.body.classList.remove('leaving'));
 }
 </script>

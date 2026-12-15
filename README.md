@@ -19,6 +19,8 @@ cantinex-analise-externa/
 ├── index.html                 Página inicial (provisória) com a escolha da análise
 ├── compartilhado/
 │   ├── tema.css               Cores do design system e tema escuro, usados por todas as páginas
+│   ├── menu.css               Aparência do menu do site e do botão "Menu"
+│   ├── menu.js                Menu do site (Início, Análise de Mercado, Público-Alvo) e botão de tema
 │   └── img/ibmex.png          Logo IBMEX do cabeçalho
 ├── mercado/                   Análise de Mercado ("O que os dados dizem")
 │   ├── index.html             Estrutura da página
@@ -32,12 +34,17 @@ cantinex-analise-externa/
     └── publico-alvo.js        Abertura dividida, menu de tópicos, legendas e indicadores
 ```
 
-Para adicionar uma nova análise (por exemplo, Concorrentes): crie uma pasta com o próprio `index.html`, carregue `../compartilhado/tema.css` antes do CSS da página, copie o cabeçalho de uma das análises e inclua o link da nova análise no `<nav class="nav">` de todas as páginas e na página inicial.
+Para adicionar uma nova análise (por exemplo, Concorrentes):
+1. Crie uma pasta com o próprio `index.html`.
+2. No `<head>`, carregue `../compartilhado/tema.css` e `../compartilhado/menu.css` antes do CSS da página.
+3. Copie o cabeçalho de uma das análises (logo IBMEX e botão `id="mbtn"`).
+4. No fim do `<body>`, antes dos scripts da página, carregue `<script src="../compartilhado/menu.js" data-raiz="../" data-atual="nome-da-pasta"></script>`.
+5. Em `compartilhado/menu.js`, inclua a análise na lista `PAGINAS`, e acrescente um cartão na página inicial.
 
 ## Navegação e tema
-- O cabeçalho de todas as páginas tem os links "Análise de Mercado" e "Público-Alvo"; a página atual fica marcada com `aria-current="page"`.
-- A logo IBMEX leva à página inicial.
-- O tema claro/escuro é salvo no navegador (`localStorage`, chave `cantinex-tema-v1`). Como as páginas ficam no mesmo endereço, a escolha vale para o site inteiro.
+- O cabeçalho de todas as páginas tem só a logo IBMEX (que leva à página inicial) e o botão "Menu".
+- O menu é o mesmo em todas as páginas: Início, Análise de Mercado e Público-Alvo, com a página atual destacada em dourado. Ele é montado por `compartilhado/menu.js`; clicar na página atual volta ao começo dela (no Público-Alvo, à abertura dividida).
+- A troca de tema claro/escuro fica dentro do menu, em "Aparência". A escolha é salva no navegador (`localStorage`, chave `cantinex-tema-v1`) e vale para o site inteiro.
 
 ## Análise de Mercado: cadastrar ou atualizar um artigo
 O conteúdo fica em `mercado/cards.js`. A página carrega esse arquivo diretamente: o que for alterado nele aparece no site.
