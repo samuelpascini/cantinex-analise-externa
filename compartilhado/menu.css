@@ -31,14 +31,9 @@
 @media(max-width:620px){.pmenu{padding:2rem 20px}}
 @media (prefers-reduced-motion:reduce){.pmenu,.pmenu *{transition:none!important}}
 
-/* Transição entre as páginas do site: a página atual (com o menu aberto) desliza para a direita
-   e a nova entra vindo da esquerda. Usa as transições de navegação do navegador (Chrome, Edge e
-   Safari recentes); nos demais, menu.js faz uma saída simples antes de trocar de página. */
-@media (prefers-reduced-motion:no-preference){
-  @view-transition{navigation:auto}
-  ::view-transition-old(root){animation:cx-sai .42s cubic-bezier(.7,0,.2,1) both}
-  ::view-transition-new(root){animation:cx-entra .55s .04s cubic-bezier(.2,.7,.2,1) both}
-}
-@keyframes cx-sai{to{opacity:0;transform:translateX(8%)}}
-@keyframes cx-entra{from{opacity:0;transform:translateX(-6%)}}
-html.cx-saindo body{opacity:0;transform:translateX(4%);transition:opacity .3s ease,transform .3s cubic-bezier(.7,0,.2,1)}
+/* Transição entre as páginas do site (feita por menu.js, igual em qualquer navegador):
+   ao sair, a página atual desliza para a direita e some; ao entrar, a nova vem da esquerda. */
+@keyframes cx-entra{from{translate:-6vw 0;opacity:0}}
+html.cx-saindo body>*{translate:7vw 0!important;opacity:0!important;transition:translate .34s cubic-bezier(.7,0,.2,1),opacity .28s ease!important}
+html.cx-entrando body>*{animation:cx-entra .5s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){html.cx-saindo body>*,html.cx-entrando body>*{transition:none!important;animation:none!important;translate:none!important}}

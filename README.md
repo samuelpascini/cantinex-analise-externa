@@ -49,7 +49,7 @@ Para adicionar uma nova análise (por exemplo, Concorrentes):
 - A troca de tema claro/escuro fica dentro do menu, em "Aparência". A escolha é salva no navegador (`localStorage`, chave `cantinex-tema-v1`) e vale para o site inteiro.
 
 ## Animações
-- **Troca de página:** a página atual sai deslizando para a direita e a nova entra pela esquerda. Usa as transições de navegação do navegador (`@view-transition`, em `compartilhado/menu.css`), disponíveis no Chrome, no Edge e no Safari recentes; nos demais navegadores, `menu.js` faz uma saída simples antes de trocar de página.
+- **Troca de página:** a página atual sai deslizando para a direita e a nova entra pela esquerda, em qualquer navegador. Vale para o menu, os cartões da página inicial e a logo do cabeçalho. A saída é feita por `compartilhado/menu.js` (função `ir`), que deixa um aviso em `sessionStorage`; o script no `<head>` de cada página lê esse aviso e aplica a entrada (estilos no fim de `compartilhado/menu.css`).
 - **Entrada da Análise de Mercado:** o título sobe, a foto aparece e os cards surgem em sequência; cada logo aparece só depois de carregada (`mercado/entrada.js` e o fim de `mercado/styles.css`). A animação se repete quando a grade é filtrada.
 - **Rolagem:** a roda do mouse rola um pouco mais devagar e com desaceleração suave (`compartilhado/rolagem.js`, ajustável em `VELOCIDADE` e `SUAVIDADE`). Toque, trackpad, teclado e áreas com rolagem própria continuam com o comportamento normal.
 - Tudo isso é desligado para quem ativou "reduzir movimento" no sistema.

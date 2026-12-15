@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Análise Externa | Projeto Cantinex</title>
-<script>try{if(localStorage.getItem('cantinex-tema-v1')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<script>try{if(localStorage.getItem('cantinex-tema-v1')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}
+try{if(sessionStorage.getItem('cx-entrada')){sessionStorage.removeItem('cx-entrada');document.documentElement.classList.add('cx-entrando')}}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="compartilhado/tema.css">
@@ -33,19 +34,19 @@ a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;curso
 @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-12%)}}
 .hero-in{position:relative;max-width:1180px;margin:0 auto}
 .eb{display:inline-flex;align-items:center;gap:.7rem;font-size:.9rem;font-weight:500;color:var(--gold);margin:0 0 1.2rem}
-.eb::before{content:"";width:2.4rem;height:2px;background:var(--gold);transform-origin:left;animation:line 1s .2s var(--e) both}
+.eb::before{content:"";width:2.4rem;height:2px;background:var(--gold);transform-origin:left;animation:line .5s .05s var(--e) both}
 @keyframes line{from{transform:scaleX(0)}}
 h1{margin:0;font-size:clamp(2.8rem,1.4rem + 6vw,6.2rem);font-weight:600;line-height:.98;letter-spacing:-.045em}
-h1 span{display:inline-block;animation:rise 1s var(--e) both}
-h1 span:nth-child(2){animation-delay:.12s;color:var(--gold)}
+h1 span{display:inline-block;animation:rise .5s var(--e) both}
+h1 span:nth-child(2){animation-delay:.05s;color:var(--gold)}
 @keyframes rise{from{opacity:0;transform:translateY(.45em)}}
-.lede{max-width:44ch;margin:1.4rem 0 0;font-size:clamp(1rem,.95rem + .3vw,1.15rem);color:var(--muted);animation:rise 1s .28s var(--e) both}
+.lede{max-width:44ch;margin:1.4rem 0 0;font-size:clamp(1rem,.95rem + .3vw,1.15rem);color:var(--muted);animation:rise .5s .1s var(--e) both}
 
 /* portas para as análises */
 .doors{flex:1;max-width:1180px;width:100%;margin:0 auto;padding:0 24px clamp(3rem,8vh,5rem);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 @media(max-width:760px){.doors{grid-template-columns:1fr}}
-.door{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:clamp(22rem,52vh,30rem);padding:clamp(1.6rem,3vw,2.6rem);border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;background:var(--brand-navy);animation:rise 1s var(--e) both;transition:transform .5s var(--e),box-shadow .5s var(--e)}
-.door:nth-child(1){animation-delay:.38s}.door:nth-child(2){animation-delay:.5s}
+.door{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:clamp(22rem,52vh,30rem);padding:clamp(1.6rem,3vw,2.6rem);border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;background:var(--brand-navy);animation:rise .55s var(--e) both;transition:transform .5s var(--e),box-shadow .5s var(--e)}
+.door:nth-child(1){animation-delay:.12s}.door:nth-child(2){animation-delay:.18s}
 .door.g{background:var(--brand-gold);color:#00104C}
 .door::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.14) 50%,transparent 70%);transform:translateX(-110%);transition:transform .9s var(--e)}
 .door:hover,.door:focus-visible{transform:translateY(-6px);box-shadow:0 24px 48px -24px rgba(0,16,76,.55)}
@@ -67,7 +68,7 @@ h1 span:nth-child(2){animation-delay:.12s;color:var(--gold)}
 .art{flex:none;width:clamp(6rem,11vw,8.5rem);height:clamp(5rem,9vw,7rem)}
 .bars{display:flex;align-items:flex-end;gap:10%;padding:0 4%}
 .bars i{flex:1;border-radius:6px 6px 2px 2px;background:var(--gold-2);transform-origin:bottom;animation:grow 1.2s var(--e) both}
-.bars i:nth-child(1){height:42%;animation-delay:.7s}.bars i:nth-child(2){height:68%;animation-delay:.8s;background:#fff}.bars i:nth-child(3){height:54%;animation-delay:.9s}.bars i:nth-child(4){height:88%;animation-delay:1s;background:#2D4BFF}
+.bars i:nth-child(1){height:42%;animation-delay:.3s}.bars i:nth-child(2){height:68%;animation-delay:.36s;background:#fff}.bars i:nth-child(3){height:54%;animation-delay:.42s}.bars i:nth-child(4){height:88%;animation-delay:.48s;background:#2D4BFF}
 @keyframes grow{from{transform:scaleY(0)}}
 .door:hover .bars i{animation:pulse 1.6s var(--e) infinite alternate}
 .door:hover .bars i:nth-child(2){animation-delay:.15s}.door:hover .bars i:nth-child(3){animation-delay:.3s}.door:hover .bars i:nth-child(4){animation-delay:.45s}

@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Público-Alvo | Projeto Cantinex</title>
-<script>try{if(localStorage.getItem('cantinex-tema-v1')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<script>try{if(localStorage.getItem('cantinex-tema-v1')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}
+try{if(sessionStorage.getItem('cx-entrada')){sessionStorage.removeItem('cx-entrada');document.documentElement.classList.add('cx-entrando')}}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../compartilhado/tema.css">

@@ -49,15 +49,23 @@
   document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
   addEventListener('resize',function(){if(nav.classList.contains('open')&&header)nav.style.top=Math.max(0,header.getBoundingClientRect().bottom)+'px'});
 
-  // troca de página com transição: onde o navegador tem transição de navegação, a própria
-  // navegação anima (ver menu.css); nos outros, a página sai deslizando antes de trocar
-  var temTransicao='onpagereveal' in window;
+  // troca de página com transição: a página atual sai deslizando para a direita e a próxima,
+  // avisada por sessionStorage (ver o script no <head> de cada página), entra pela esquerda
   var semMovimento=matchMedia('(prefers-reduced-motion: reduce)').matches;
   function ir(href){
-    if(temTransicao||semMovimento){location.href=href;return}
+    if(semMovimento){location.href=href;return}
+    try{sessionStorage.setItem('cx-entrada','1')}catch(e){}
     document.documentElement.classList.add('cx-saindo');
-    setTimeout(function(){location.href=href},300);
+    setTimeout(function(){location.href=href},320);
   }
+  // remove a marca de entrada quando a animação termina
+  if(document.documentElement.classList.contains('cx-entrando'))setTimeout(function(){document.documentElement.classList.remove('cx-entrando')},700);
+  // a logo do cabeçalho também troca de página com a transição
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a.brand[href]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;
+    if(a.href.split('#')[0]===location.href.split('#')[0])return;
+    e.preventDefault();ir(a.href);
+  });
   addEventListener('pageshow',function(){document.documentElement.classList.remove('cx-saindo');fechar()});
 
   // o item da página atual volta ao começo dela, sem recarregar
