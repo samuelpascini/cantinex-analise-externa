@@ -1,18 +1,48 @@
-# Projeto Cantinex — manutenção do site
+# Projeto Cantinex — Análise Externa
+
+Site do one-stop shop do Projeto Cantinex (IBMEX) com as análises externas do Cantin da Mari. Cada análise tem a sua própria pasta e página; as partes visuais comuns ficam em `compartilhado/`.
 
 ## Abrir
-Extraia o ZIP inteiro. Abra `index.html` no navegador. Não mova o HTML sozinho: ele depende dos arquivos vizinhos. Não é necessário instalar Node, nem executar um servidor. Opcionalmente, publique a pasta em uma hospedagem estática.
+Publique a pasta inteira em uma hospedagem estática (por exemplo, GitHub Pages) ou rode um servidor local na raiz do repositório:
 
-## Arquivos
-- `index.html`: estrutura da página e carregamento dos scripts.
-- `cards.js`: categorias (`CATS`), catálogo de imagens (`LOGOS`), artigos (`ART`) e cards em produção (`SOON`). É o arquivo que deve ser editado para atualizar conteúdo.
-- `styles.css`: identidade visual, temas, foto do hero, tamanhos dos cards e responsividade.
-- `app.js`: renderização, filtros, leitura, gráficos e recomendações.
-- `assets/logos/`: imagens locais das fontes e da IBMEX.
-- `assets/predios-referencia.jpg`: recorte fotográfico da referência fornecida, usado se a foto principal não carregar.
+```bash
+python3 -m http.server 8000
+# depois abra http://localhost:8000
+```
 
-## Cadastrar um artigo
-Copie um objeto existente no array `ART` de `cards.js`, separe os objetos por vírgula e use um `id` único (sem espaços). Exemplo de estrutura — os textos entre colchetes são placeholders, substitua antes de publicar:
+Não é preciso instalar nada. Abrir os arquivos com duplo clique também funciona, mas alguns navegadores bloqueiam a navegação entre pastas nesse modo; prefira o servidor local.
+
+## Estrutura
+
+```
+cantinex-analise-externa/
+├── index.html                 Página inicial (provisória) com a escolha da análise
+├── compartilhado/
+│   ├── tema.css               Cores do design system e tema escuro, usados por todas as páginas
+│   └── img/ibmex.png          Logo IBMEX do cabeçalho
+├── mercado/                   Análise de Mercado ("O que os dados dizem")
+│   ├── index.html             Estrutura da página
+│   ├── styles.css             Estilos da página
+│   ├── app.js                 Renderização, filtros, leitura, gráficos e recomendações
+│   ├── cards.js               Conteúdo: categorias, logos e artigos
+│   └── assets/                Logos das fontes e recorte da foto de abertura
+└── publico-alvo/              Análise de Público-Alvo (Consumidores e Motivações de consumo)
+    ├── index.html             Estrutura e textos da página
+    ├── publico-alvo.css       Estilos da página
+    └── publico-alvo.js        Abertura dividida, menu de tópicos, legendas e indicadores
+```
+
+Para adicionar uma nova análise (por exemplo, Concorrentes): crie uma pasta com o próprio `index.html`, carregue `../compartilhado/tema.css` antes do CSS da página, copie o cabeçalho de uma das análises e inclua o link da nova análise no `<nav class="nav">` de todas as páginas e na página inicial.
+
+## Navegação e tema
+- O cabeçalho de todas as páginas tem os links "Análise de Mercado" e "Público-Alvo"; a página atual fica marcada com `aria-current="page"`.
+- A logo IBMEX leva à página inicial.
+- O tema claro/escuro é salvo no navegador (`localStorage`, chave `cantinex-tema-v1`). Como as páginas ficam no mesmo endereço, a escolha vale para o site inteiro.
+
+## Análise de Mercado: cadastrar ou atualizar um artigo
+O conteúdo fica em `mercado/cards.js`. A página carrega esse arquivo diretamente: o que for alterado nele aparece no site.
+
+Copie um objeto existente no array `ART`, separe os objetos por vírgula e use um `id` único (sem espaços). Exemplo de estrutura (os textos entre colchetes são placeholders, substitua antes de publicar):
 
 ```js
 {
@@ -34,22 +64,25 @@ Copie um objeto existente no array `ART` de `cards.js`, separe os objetos por v�
 }
 ```
 
-`cat` corresponde ao `id` de uma categoria existente em `CATS`. `tags` alimenta a recomendação. `paragraphSources` acompanha a ordem dos parágrafos em `text`. Use `viz: []` se o artigo não precisar de gráfico. Os tipos existentes de visualização são `bars`, `stats`, `split`, `waffle`, `rank`, `week` e `table` (tabela com `head` e `rows`, usada nas projeções do Focus); copie um exemplo do próprio arquivo para manter a estrutura correta. Os links devem ser URLs reais. A lista `SOON` é para itens ainda não publicados; ao publicar, retire o respectivo objeto dela e adicione o artigo completo em `ART`.
+`cat` corresponde ao `id` de uma categoria existente em `CATS`. `tags` alimenta a recomendação. `paragraphSources` acompanha a ordem dos parágrafos em `text`. Use `viz: []` se o artigo não precisar de gráfico. Os tipos de visualização são `bars`, `stats`, `split`, `waffle`, `rank`, `week` e `table` (tabela com `head` e `rows`); copie um exemplo do próprio arquivo para manter a estrutura correta. Os links devem ser URLs reais. A lista `SOON` é para itens ainda não publicados; ao publicar, retire o objeto dela e adicione o artigo completo em `ART`.
 
-## Atualizar ou adicionar uma logo
-Salve a imagem em `assets/logos/`. Cadastre em `LOGOS`:
+Preserve o `id` ao editar um artigo, para não invalidar links e o histórico de leitura salvo no navegador.
+
+### Logos das fontes
+Salve a imagem em `mercado/assets/logos/` e cadastre em `LOGOS`, com o caminho relativo à pasta `mercado/`:
 
 ```js
 "Minha Fonte": { "name": "Minha Fonte", "url": "assets/logos/minha-fonte.png" }
 ```
 
-No artigo, use `img: ["Minha Fonte"]`. Para duas logos, use dois nomes. O layout mostra até duas imagens e prioriza as locais quando disponíveis. A fonte textual e as referências continuam presentes. Em caso de erro de carregamento, o nome da instituição é exibido. As imagens Harmo e IBGE ainda usam endereços externos, herdados da versão anterior.
+No artigo, use `img: ["Minha Fonte"]`. O layout mostra até duas imagens. Se uma imagem não carregar, o nome da instituição é exibido. As imagens Harmo e IBGE ainda usam endereços externos.
 
-## Atualizar os artigos
-Altere os campos do objeto correspondente, salve e recarregue a página. Não duplique o card em outras seções: recomendações, grade, filtros e leitor usam a mesma base. Preserve o `id` para não invalidar links e histórico local. O progresso e a preferência de tema são armazenados no navegador (`localStorage`), não em um banco de dados remoto.
+### Foto de abertura
+Fotografia principal: Hanson Lu / Unsplash, https://unsplash.com/photos/low-angle-photography-of-buldings-ac_QmQkI5zA . A URL está em `mercado/styles.css`, na regra `.hero-visual::before`. A foto principal depende de internet; `mercado/assets/predios-referencia.jpg` é o recorte local usado como alternativa.
 
-## Foto de abertura
-Fotografia principal: Hanson Lu / Unsplash, https://unsplash.com/photos/low-angle-photography-of-buldings-ac_QmQkI5zA . A URL da imagem está em `styles.css`, na regra `.hero-visual::before`. O ambiente de criação não permitiu baixar o original, portanto a foto principal depende de internet; há um recorte local da imagem de referência para fallback. O fade lateral e os filtros de saturação, brilho e contraste são aplicados no CSS, com variações para tema claro e escuro. A foto é decorativa e não representa necessariamente Belo Horizonte.
+## Análise de Público-Alvo
+Os textos e números ficam em `publico-alvo/index.html`. As explicações dos gráficos estão nos atributos `data-tt` (título) e `data-tip` (texto) de cada barra, faixa ou item; as explicações dos indicadores ficam no bloco `.more` de cada `.fig`. O gráfico de fatores de escolha e o calendário semanal são montados em `publico-alvo/publico-alvo.js` (constantes `F`, `rows`, `why` e `daySum`).
 
-## Verificação
-A sintaxe dos scripts foi conferida com Node. O navegador do ambiente bloqueou a abertura de páginas locais e do endereço de teste, portanto a conferência visual e funcional deve ser feita em seu navegador.
+A página "Sobre a pesquisa" de cada seção (metodologia, fontes e como ler os números) fica nos blocos `<section class="about">`, abertos pelo link "Saiba mais" do menu de tópicos.
+
+Fonte do conteúdo: apresentação "Análise de Público Alvo Cantinex" e dossiês de público-alvo do projeto (dezembro de 2026).

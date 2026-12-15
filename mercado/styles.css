@@ -1,21 +1,9 @@
 :root{
-  --navy:#00104C; --gold:#BF9457; --gold-2:#DBB376; --blue:#2D4BFF;
-  --bg:#FBFAFA; --surface:#FFFFFF; --text:#00104C; --muted:#5B6065; --line:#D7D9DC;
-  --tint-a:#EDEFF5; --tint-b:#F5EEE3; --chip:#FFFFFF; --chip-on:#00104C; --chip-on-text:#FFFFFF;
-  --header:rgba(251,250,250,.78); --box-head:#00104C; --box-body:#F6EEDF; --box-text:#00104C;
-  --track:#ECEDEF; --num:#2D4BFF;
-  color-scheme:light;
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
 }
-:root[data-theme="dark"]{
-  --bg:#060C24; --surface:#0D1533; --text:#EEF0F6; --muted:#A3A9B8; --line:#24304F;
-  --tint-a:#141E42; --tint-b:#2A2418; --chip:#0D1533; --chip-on:#DBB376; --chip-on-text:#060C24;
-  --header:rgba(6,12,36,.72); --box-head:#1B2A66; --box-body:#1A1A1F; --box-text:#EEF0F6;
-  --track:#1A2445; --num:#8EA0FF; --navy:#C9D0E8;
-  color-scheme:dark;
-}
+/* As cores e o tema escuro vêm de ../compartilhado/tema.css */
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);-webkit-text-size-adjust:100%}
 html.locked,html.locked body{overflow:hidden}
@@ -297,15 +285,16 @@ button{font:inherit;color:inherit}
 @media(hover:none){.card:hover{transform:none}.card:hover .source-logo img,.card:hover .thumb svg{transform:none}}
 
 /* Hero fotográfico: o fade acompanha automaticamente --bg do tema. */
-.hero {position:relative;isolation:isolate;min-height:340px;padding:70px 24px 48px;display:flex;align-items:center;overflow:hidden;}
+.hero {position:relative;isolation:isolate;width:100%;max-width:none;min-height:340px;padding:70px max(24px, calc((100% - 1180px) / 2 + 24px)) 48px;display:flex;align-items:center;overflow:hidden;}
 .hero-copy {position:relative;z-index:1;min-width:0;width:55%;}
-.hero-visual {position:absolute;inset:0 0 0 43%;z-index:-1;overflow:hidden;pointer-events:none;}
+.hero-visual {position:absolute;inset:0 0 0 max(36%, calc((100% - 1180px) / 2 + 460px));z-index:-1;overflow:hidden;pointer-events:none;}
 .hero-visual::before {content:"";position:absolute;inset:0;background-image:url("https://images.unsplash.com/photo-1565669887374-29b7c800d408?auto=format&fit=crop&w=1600&q=85"),url("assets/predios-referencia.jpg");background-size:cover;background-position:center 48%;filter:saturate(.60) contrast(.94) brightness(1.08);}
 .hero-visual::after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,color-mix(in srgb,var(--bg) 80%,transparent) 15%,color-mix(in srgb,var(--bg) 18%,transparent) 55%,transparent 85%),linear-gradient(0deg,var(--bg) 0%,transparent 25%,transparent 85%,color-mix(in srgb,var(--bg) 25%,transparent) 100%);}
 :root[data-theme="dark"] .hero-visual::before {filter:saturate(.62) brightness(.57) contrast(1.10);}
 :root[data-theme="dark"] .hero-visual::after {background:linear-gradient(90deg,var(--bg) 0%,color-mix(in srgb,var(--bg) 85%,transparent) 16%,color-mix(in srgb,var(--bg) 22%,transparent) 58%,transparent 88%),linear-gradient(0deg,var(--bg),transparent 28%);}
 @media(max-width:920px){.hero{min-height:290px;padding:44px 24px 32px}.hero-copy{width:61%}.hero-visual{left:40%}}
 @media(max-width:620px){.hero{min-height:250px;padding:30px 14px 26px;align-items:center}.hero-copy{width:100%;max-width:370px}.hero-visual{left:26%;opacity:.35}.hero-visual::after,:root[data-theme="dark"] .hero-visual::after{background:linear-gradient(90deg,var(--bg),color-mix(in srgb,var(--bg) 65%,transparent) 55%,transparent),linear-gradient(0deg,var(--bg),transparent 40%)}.hero h1{max-width:13ch}.hero p{max-width:32ch}}
+
 
 /* Tabela de projeções */
 .vtable-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
