@@ -120,7 +120,7 @@ document.getElementById('reset').addEventListener('click',()=>{
   lidos=new Set();ultimo=null;try{localStorage.removeItem(KEY);localStorage.removeItem(KEY_LAST)}catch(e){}
   renderRec();renderGrid();renderProgress();
 });
-document.getElementById('home-link').addEventListener('click',e=>{e.preventDefault();window.scrollTo({top:0,behavior:'smooth'})});
+document.getElementById('home-link')?.addEventListener('click',e=>{e.preventDefault();window.scrollTo({top:0,behavior:'smooth'})});
 
 /* ---------- Visualizações ---------- */
 function fmt(v){return String(v).replace('.',',')+'%'}

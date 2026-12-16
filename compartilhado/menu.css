@@ -1,0 +1,39 @@
+/* Menu do site (Início, Análise de Mercado, Público-Alvo) e troca de tema.
+   Usado por todas as páginas; o conteúdo é montado por compartilhado/menu.js. */
+
+.mbtn{display:inline-flex;align-items:center;gap:9px;margin-left:auto;min-height:44px;padding:0 4px;font:inherit;font-size:.82rem;font-weight:500;color:var(--text);background:none;border:0;cursor:pointer}
+.mbtn i{position:relative;display:block;width:22px;height:2px;background:var(--gold);transition:background .3s}
+.mbtn i::before,.mbtn i::after{content:"";position:absolute;left:0;width:22px;height:2px;background:var(--gold);transition:transform .35s cubic-bezier(.7,0,.2,1)}
+.mbtn i::before{top:-7px}.mbtn i::after{top:7px}
+.mbtn[aria-expanded="true"] i{background:transparent}
+.mbtn[aria-expanded="true"] i::before{transform:translateY(7px) rotate(45deg)}
+.mbtn[aria-expanded="true"] i::after{transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:620px){.mbtn b{display:none}}
+
+.pmenu{position:fixed;left:0;right:0;bottom:0;top:56px;z-index:19;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:.2rem;padding:3rem clamp(1.5rem,6vw,6rem);background:var(--bg);color:var(--text);overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .5s,visibility 0s .5s}
+.pmenu.open{opacity:1;visibility:visible;transition:opacity .5s,visibility 0s}
+.pmenu-lines{position:absolute;inset:0;width:100%;height:100%;color:var(--line);opacity:.55;pointer-events:none}
+.pmenu-eb{position:relative;margin:0 0 1.2rem;font-size:.85rem;font-weight:500;color:var(--gold);opacity:0;transition:opacity .6s}
+.pmenu a{position:relative;display:block;text-align:right;text-decoration:none;font-size:clamp(2rem,1.2rem + 3vw,4.2rem);font-weight:600;line-height:1.15;letter-spacing:-.035em;color:var(--text);opacity:0;transform:translateX(2rem);transition:transform .7s cubic-bezier(.7,0,.2,1),opacity .7s,color .3s}
+.pmenu a:hover{color:var(--gold)}
+.pmenu a[aria-current="page"]{color:var(--gold)}
+.pmenu a[aria-current="page"]::after{content:"";position:absolute;right:0;bottom:-.1em;width:1.4em;height:3px;border-radius:3px;background:var(--gold)}
+.pmenu-theme{position:relative;display:flex;align-items:center;gap:1rem;margin-top:2.4rem;padding-top:1.4rem;border-top:1px solid var(--line);opacity:0;transition:opacity .6s .3s}
+.pmenu-theme span{font-size:.85rem;color:var(--muted)}
+.pmenu .theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:99px;font:inherit;font-size:.88rem;cursor:pointer;transition:border-color .2s}
+.pmenu .theme-toggle:hover{border-color:var(--gold)}
+.pmenu .theme-toggle svg{width:18px;height:18px;flex:none}
+.pmenu .theme-toggle .theme-label{display:inline}
+.pmenu.open .pmenu-eb,.pmenu.open .pmenu-theme{opacity:1}
+.pmenu.open a{opacity:1;transform:none}
+.pmenu.open a:nth-of-type(2){transition-delay:.07s}
+.pmenu.open a:nth-of-type(3){transition-delay:.14s}
+@media(max-width:620px){.pmenu{padding:2rem 20px}}
+@media (prefers-reduced-motion:reduce){.pmenu,.pmenu *{transition:none!important}}
+
+/* Transição entre as páginas do site (feita por menu.js, igual em qualquer navegador):
+   ao sair, a página atual desliza para a direita e some; ao entrar, a nova vem da esquerda. */
+@keyframes cx-entra{from{translate:-6vw 0;opacity:0}}
+html.cx-saindo body>*{translate:7vw 0!important;opacity:0!important;transition:translate .34s cubic-bezier(.7,0,.2,1),opacity .28s ease!important}
+html.cx-entrando body>*{animation:cx-entra .5s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){html.cx-saindo body>*,html.cx-entrando body>*{transition:none!important;animation:none!important;translate:none!important}}

@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Público-Alvo | Projeto Cantinex</title>
+<script>try{if(localStorage.getItem('cantinex-tema-v1')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}
+try{if(sessionStorage.getItem('cx-entrada')){sessionStorage.removeItem('cx-entrada');document.documentElement.classList.add('cx-entrando')}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../compartilhado/tema.css">
+<link rel="stylesheet" href="../compartilhado/menu.css">
+<link rel="stylesheet" href="publico-alvo.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="brand" href="../" title="Início do portal"><img src="../compartilhado/img/ibmex.png" alt=""> IBMEX <span>Projeto Cantinex</span></a>
+    <button type="button" class="mbtn" id="mbtn"><i></i><b>Menu</b></button>
+  </div>
+</header>
+
+<main class="hero" id="hero" aria-label="Escolha uma seção">
+  <a class="half l" href="#consumidores" data-open="consumidores">
+    <svg class="lines" aria-hidden="true"></svg>
+    <h2 class="big">Consumidores</h2>
+    <ul><li>2.1 - Moradores;</li><li>2.2 - Renda e Empresas do entorno;</li><li>2.3 - Perfis.</li></ul>
+    <span class="go">Abrir</span>
+  </a>
+  <a class="half r" href="#motivacoes" data-open="motivacoes">
+    <svg class="lines" aria-hidden="true"></svg>
+    <h2 class="big">Motivações de consumo</h2>
+    <ul><li>3.1 - Escolha e formato;</li><li>3.2 - Substitutos do almoço;</li><li>3.3 - Pratos e dias;</li><li>3.4 - Ações e tempo de almoço.</li></ul>
+    <span class="go">Abrir</span>
+  </a>
+</main>
+
+
+
+
+
+
+<section class="view" id="consumidores" aria-label="Consumidores">
+  <div class="band"><svg class="lines" aria-hidden="true"></svg><div class="in">
+    <h1 class="big">Consumidores</h1>
+    <ul><li>2.1 - Moradores;</li><li>2.2 - Renda e Empresas do entorno;</li><li>2.3 - Perfis.</li></ul>
+  </div></div>
+  <div class="body">
+    <nav class="side" aria-label="Tópicos de Consumidores">
+      <div class="pesq"><p>Pesquisa</p><button type="button" data-about="consumidores" aria-haspopup="dialog" aria-label="Sobre a pesquisa: saiba mais"><span class="d">Saiba mais</span><span class="m">Sobre a pesquisa</span></button></div>
+      <p>Tópicos</p>
+      <a href="#c-moradores">Moradores</a>
+      <a href="#c-salarios">Renda do trabalhador</a>
+      <a href="#c-empresas">Empresas vizinhas</a>
+      <a href="#c-renda">Renda por perfil</a>
+      <a href="#c-precos">Preço do almoço em BH</a>
+      <a href="#c-peso">Peso do almoço na renda</a>
+      <a href="#c-personas">Perfis</a>
+    </nav>
+    <div>
+            <article class="ch" id="c-moradores">
+        <h2 class="rv">Moradores</h2>
+        <p class="key rv">De dia, 70% dos moradores saem do bairro; quem fica em casa chega pelo delivery.</p>
+        <div class="ctx rv">
+          <p><b>O que mostra</b>Onde trabalham os moradores do Buritis que têm ocupação, segundo o Censo 2022. Mais de dois terços passam o dia fora do bairro, em outro ponto de BH ou em outra cidade.</p>
+          <p><b>Por que importa</b>O morador, que tem a renda mais alta, quase não está no bairro na hora do almoço de dia útil. Ele é cliente do delivery, da noite e do fim de semana. O salão no almoço depende de quem trabalha e estuda ao redor.</p>
+        </div>
+        <div class="rv">
+          <div class="seg" data-seg>
+            <div data-w="61.6" tabindex="0" data-tt="61,6% · Fora, em BH" data-tip="Moradores com ocupação que trabalham fora de casa, em outro ponto de Belo Horizonte. Saem de manhã e, em geral, não estão no bairro no almoço de dia útil."></div>
+            <div data-w="8.7" tabindex="0" data-tt="8,7% · Outra cidade" data-tip="Moradores que trabalham em outro município. Também passam o dia fora do Buritis."></div>
+            <div data-w="19" tabindex="0" data-tt="19,0% · Em casa" data-tip="Moradores que trabalham em casa (home office), cerca de 4,7 mil pessoas. São os moradores disponíveis na hora do almoço, e o público natural do delivery de almoço. Em BH, essa parcela é de 16,8%."></div>
+            <div data-w="10.7" tabindex="0" data-tt="10,7% · Demais" data-tip="Restante dos moradores ocupados, obtido por diferença em relação ao total. O Censo não detalha onde esse grupo trabalha neste recorte."></div>
+          </div>
+          <div class="segl"><div style="width:61.6%"><b>61,6%</b>Fora, em BH</div><div style="width:8.7%"><b>8,7%</b>Outra cidade</div><div style="width:19%"><b>19,0%</b>Em casa</div><div style="width:10.7%"><b>10,7%</b>Demais</div></div>
+          <p class="hint">Passe o mouse ou toque em cada faixa para ver a explicação.</p>
+        </div>
+        <div class="figs rv">
+          <div class="fig"><span class="n">≈ 4,7 mil</span><span class="fl">em home office: público do delivery</span>
+            <div class="more"><div><p><b>O que significa.</b> Número aproximado de moradores do Buritis que trabalham em casa (19% dos ocupados do bairro). São as pessoas que ficam no bairro durante o dia.</p><p><b>Impacto para o Cantin.</b> É o público do delivery de almoço: renda alta, valoriza praticidade e qualidade. Mas compete com a cozinha de casa (veja Substitutos do almoço).</p><p class="og">Origem: IBGE, Censo 2022.</p></div></div></div>
+          <div class="fig"><span class="n">72,2%</span><span class="fl">vão de carro (BH: 34,8%)</span>
+            <div class="more"><div><p><b>O que significa.</b> Parcela dos moradores que trabalham fora e vão ao trabalho de carro. Em BH, a média é menos da metade disso.</p><p><b>Impacto para o Cantin.</b> Reforça que o morador sai do bairro de dia e não passa a pé pela porta no horário do almoço. Para ele, os canais certos são delivery, encomenda e retirada rápida.</p><p class="og">Origem: IBGE, Censo 2022 (área O5).</p></div></div></div>
+          <div class="fig"><span class="n">R$ 8.000</span><span class="fl">renda mediana (BH: R$ 2.500)</span>
+            <div class="more"><div><p><b>O que significa.</b> Renda mediana do responsável pelo domicílio no Buritis: metade ganha mais que isso, metade ganha menos. É mais que o triplo da mediana da cidade.</p><p><b>Impacto para o Cantin.</b> O morador comporta um ticket mais alto que a média de BH. Para ele, pesam mais a qualidade, a constância do sabor e a pontualidade da entrega do que alguns reais de diferença.</p><p class="og">Origem: IBGE, Censo 2022 (valores de 2022).</p></div></div></div>
+        </div>
+        <p class="hint">Toque em um número para ver o que ele significa e o impacto para o Cantin.</p>
+        <p class="lead rv">O almoço presencial de dia útil depende do público flutuante.</p>
+        <p class="src">Fonte: IBGE, Censo 2022 (área de ponderação O5). "Demais" calculado por diferença.</p>
+      </article>
+
+      <article class="ch" id="c-salarios">
+        <h2 class="rv">Renda do trabalhador</h2>
+        <p class="key rv">Quem trabalha no entorno ganha 1,2 salário mínimo, cerca de ¼ da renda do morador.</p>
+        <div class="ctx rv">
+          <p><b>O que mostra</b>O salário de contratação em BH das funções típicas de quem trabalha nos negócios vizinhos ao Cantin: recepção de clínicas, farmácias, escritórios, supermercado e comércio.</p>
+          <p><b>Por que importa</b>É quem almoça no salão em dia útil. Com renda perto de 1,2 salário mínimo, o preço do prato do dia pesa muito na decisão, e o vale-refeição é parte importante do pagamento.</p>
+        </div>
+        <p class="cap">Salário de admissão em BH, R$ por mês</p>
+        <div class="bars rv" data-bars data-max="5050">
+          <div class="bar" tabindex="0" data-tt="Reitoria do IFMG · R$ 5.050" data-tip="Para a Reitoria do IFMG, usamos a mediana de renda da administração pública em BH (Censo 2022), já que servidores não são contratados pelo Caged. É o maior valor e puxa a média para cima: sem ele, a média cai para R$ 1.858."><span>Reitoria do IFMG</span><i class="g" data-v="5050"></i><b>5.050</b></div>
+          <div class="bar" tabindex="0" data-tt="Assistente adm. · R$ 2.377" data-tip="Função usada para os 3 escritórios e imobiliárias vizinhos e para a UNA."><span>Assistente adm.</span><i data-v="2377"></i><b>2.377</b></div>
+          <div class="bar" tabindex="0" data-tt="Atendente farmácia · R$ 1.798" data-tip="Função usada para as 3 farmácias do entorno, que funcionam das 7h às 23h, com almoço em escala."><span>Atendente farmácia</span><i data-v="1798"></i><b>1.798</b></div>
+          <div class="bar" tabindex="0" data-tt="Recepcionista · R$ 1.792" data-tip="Função usada para as 2 academias, o pet shop e a clínica de terapias."><span>Recepcionista</span><i data-v="1792"></i><b>1.792</b></div>
+          <div class="bar" tabindex="0" data-tt="Recepção consultório · R$ 1.762" data-tip="Função usada para as 4 clínicas odontológicas vizinhas. Quem trabalha ali almoça entre um paciente e outro, em horário irregular."><span>Recepção consultório</span><i data-v="1762"></i><b>1.762</b></div>
+          <div class="bar" tabindex="0" data-tt="Caixa mercado · R$ 1.613" data-tip="Função usada para o Supernosso, um dos maiores empregadores do entorno."><span>Caixa mercado</span><i data-v="1613"></i><b>1.613</b></div>
+          <div class="bar" tabindex="0" data-tt="Balconista · R$ 1.538" data-tip="Função usada para as 2 lojas do entorno."><span>Balconista</span><i data-v="1538"></i><b>1.538</b></div>
+          <div class="bar" tabindex="0" data-tt="Caixa lotérica · R$ 1.489" data-tip="Função usada para a lotérica. É o menor salário de referência do entorno."><span>Caixa lotérica</span><i data-v="1489"></i><b>1.489</b></div>
+        </div>
+        <p class="hint">Passe o mouse ou toque em cada barra para ver a qual negócio vizinho ela se refere.</p>
+        <div class="figs rv">
+          <div class="fig"><span class="n">R$ 2.017</span><span class="fl">média (1,24 salário mínimo)</span>
+            <div class="more"><div><p><b>O que significa.</b> Média do salário de referência dos 20 negócios vizinhos que não são concorrentes, cada um com o mesmo peso. Dividida pelo salário mínimo de 2026 (R$ 1.621), dá 1,24 salário mínimo.</p><p><b>Impacto para o Cantin.</b> Almoçar o prato feito médio de BH todo dia útil custaria cerca de um terço dessa renda. O trabalhador do entorno é sensível a preço e tende a voltar a poucos lugares que cabem no orçamento.</p><p class="og">Origem: Cálculo IBMEX sobre o Novo Caged. O Caged mede o salário de contratação; quem tem mais tempo de casa ganha um pouco mais.</p></div></div></div>
+          <div class="fig"><span class="n">R$ 1.792</span><span class="fl">mediana (1,11 salário mínimo)</span>
+            <div class="more"><div><p><b>O que significa.</b> Valor do meio: metade dos negócios vizinhos tem salário de referência abaixo disso. A mediana é menor que a média porque a Reitoria do IFMG puxa a média para cima.</p><p><b>Impacto para o Cantin.</b> O trabalhador típico do entorno ganha perto de 1,1 salário mínimo. É esse cliente que o prato do dia precisa atender.</p><p class="og">Origem: Cálculo IBMEX.</p></div></div></div>
+          <div class="fig"><span class="n">¼</span><span class="fl">da renda do morador</span>
+            <div class="more"><div><p><b>O que significa.</b> O trabalhador do entorno (cerca de R$ 2,0 mil) ganha aproximadamente um quarto do rendimento médio do trabalho do morador do Buritis (cerca de R$ 8,5 mil, Censo 2022).</p><p><b>Impacto para o Cantin.</b> São dois públicos com bolsos muito diferentes, em horários e canais diferentes. Uma oferta única de preço não atende bem aos dois.</p><p class="og">Origem: Cálculo IBMEX sobre Novo Caged e Censo 2022.</p></div></div></div>
+        </div>
+        <p class="src">Fonte: Novo Caged/MTE via Portal Salário (admissão em BH, 2025 e 2026); IBGE, Censo 2022. Salário mínimo de R$ 1.621. Cálculo IBMEX.</p>
+      </article>
+
+      <article class="ch" id="c-empresas">
+        <h2 class="rv">Empresas vizinhas</h2>
+        <p class="key rv">Saúde lidera o entorno: um em cada cinco vizinhos é clínica, quatro delas de odontologia.</p>
+        <div class="ctx rv">
+          <p><b>O que mostra</b>Que tipo de negócio existe a até 400 m equivalentes do Cantin, considerando as ladeiras e o caminho real pelas ruas, e em que horário esses vizinhos funcionam.</p>
+          <p><b>Por que importa</b>Esses negócios são a clientela de dia útil e os candidatos a convênio. O tipo de negócio diz como cada um almoça: clínicas têm horário irregular, farmácias e supermercado trabalham em escala.</p>
+        </div>
+        <div class="split2 rv">
+          <div><div class="huge">25</div><p style="font-size:1.15rem;margin:.4rem 0 0">vizinhos</p><p class="fl" style="margin-top:.6rem;max-width:26ch">Estabelecimentos a até 400 m equivalentes. No raio mais próximo, de até 200 m, o Cantin é o único restaurante de almoço.</p></div>
+          <div>
+            <div class="bars" data-bars data-max="20">
+              <div class="bar" tabindex="0" data-tt="Saúde · 20%" data-tip="5 dos 25 vizinhos: 4 clínicas odontológicas e 1 clínica de terapias. Quem trabalha ali almoça entre pacientes, em horário irregular. Encaixam pedido antecipado, retirada rápida e entrega na clínica."><span>Saúde</span><i class="g" data-v="20"></i><b>20%</b></div>
+              <div class="bar" tabindex="0" data-tt="Farmácias e varejo · 12%" data-tip="Inclui as farmácias, abertas das 7h às 23h, e o varejo do entorno. Com equipe em escala, o almoço se espalha entre 11h e 15h."><span>Farmácias e varejo</span><i data-v="12"></i><b>12%</b></div>
+              <div class="bar" tabindex="0" data-tt="Escritórios · 12%" data-tip="Escritórios e imobiliárias. Rotina administrativa, com horário de almoço mais previsível."><span>Escritórios</span><i data-v="12"></i><b>12%</b></div>
+            </div>
+            <p class="fl" style="margin:1rem 0 0" tabindex="0" data-tt="Concorrentes e outros" data-tip="Concorrentes: negócios de alimentação a até 400 m, todos na faixa de 200 a 400 m (como Lanche Rapidinho e Subway). Outros: academias, salão e barbearia, UNA, Reitoria do IFMG, pet shop e lotérica.">Concorrentes 12%; outros 24%.</p>
+          </div>
+        </div>
+        <p class="hint">Passe o mouse ou toque nas barras para ver quem está em cada grupo.</p>
+        <h3 class="h3s rv">Horário dos vizinhos</h3>
+        <div class="figs rv">
+          <div class="fig"><span class="n">91%</span><span class="fl">abrem no almoço</span>
+            <div class="more"><div><p><b>O que significa.</b> Dos 22 vizinhos que não são concorrentes, 91% estão abertos no almoço de dia útil.</p><p><b>Impacto para o Cantin.</b> Quase todo o entorno está trabalhando na hora do almoço: é a base de clientes de segunda a sexta.</p></div></div></div>
+          <div class="fig"><span class="n">50%</span><span class="fl">no sábado</span>
+            <div class="more"><div><p><b>O que significa.</b> Metade dos vizinhos funciona no sábado entre 12h e 13h.</p><p><b>Impacto para o Cantin.</b> Dá base para testar o almoço de sábado, com público de quem trabalha ao redor.</p></div></div></div>
+          <div class="fig"><span class="n">27%</span><span class="fl">depois das 19h30</span>
+            <div class="more"><div><p><b>O que significa.</b> Abertos à noite: as farmácias, o Supernosso, a academia e a barbearia.</p><p><b>Impacto para o Cantin.</b> O movimento de vizinhos à noite é pequeno. Uma eventual operação noturna depende mais do delivery para moradores do que do entorno.</p></div></div></div>
+        </div>
+        <p class="src">Fonte: Google Maps e OpenStreetMap, contagem IBMEX (até 400 m equivalentes); horários publicados. Consulta em 02 e 03/12/2026.</p>
+      </article>
+
+            <article class="ch" id="c-renda">
+        <h2 class="rv">Renda por perfil</h2>
+        <p class="key rv">O preço aceito vai de R$ 22 a R$ 47 conforme o bolso de cada perfil de consumidor.</p>
+        <div class="ctx rv">
+          <p><b>O que mostra</b>Os cinco perfis de consumidor do entorno, quem são, quanto ganham e a faixa de preço de almoço que cada um tende a aceitar.</p>
+          <p><b>Por que importa</b>A mesma refeição pode ser barata para um perfil e cara para outro. Conhecer as faixas ajuda a montar o cardápio em níveis: prato do dia, opção menor e pratos de maior valor.</p>
+        </div>
+        <div class="tbl stack rv"><table class="money"><thead><tr><th>Perfil</th><th>Quem é</th><th>Renda</th><th>Faixa de preço</th></tr></thead><tbody>
+          <tr><td>Operacional do comércio</td><td class="w">Caixas, balconistas, atendentes de farmácia</td><td class="v">R$ 1,5 a 1,8 mil</td><td class="v">R$ 22 a 29</td></tr>
+          <tr><td>Administrativo e recepção</td><td class="w">Recepção de clínicas e academias, assistentes de escritório</td><td class="v">R$ 1,8 a 2,4 mil</td><td class="v">R$ 29 a 33</td></tr>
+          <tr><td>Docentes e saúde</td><td class="w">Professores e profissionais de saúde (mediana de BH)</td><td class="v">R$ 3.000</td><td class="v">R$ 32 a 38</td></tr>
+          <tr><td>Servidores do IFMG</td><td class="w">Servidores da Reitoria (mediana da administração pública em BH)</td><td class="v">R$ 5.050</td><td class="v">R$ 32 a 47</td></tr>
+          <tr><td>Morador em home office</td><td class="w">Moradores do Buritis que trabalham em casa</td><td class="v">R$ 8.000</td><td class="v">R$ 38 a 47</td></tr>
+        </tbody></table></div>
+        <p class="hint">As faixas de preço são um critério IBMEX: partem do peso do almoço na renda de cada perfil e dos preços medidos em BH. Ainda precisam ser confirmadas na pesquisa de caixa ("se o prato subisse R$ 3, viria com a mesma frequência?").</p>
+        <p class="src">Fonte: Novo Caged/MTE; IBGE, Censo 2022; INEP 2024; Pluxee 2025. Faixas de preço.</p>
+      </article>
+
+      <article class="ch" id="c-precos">
+        <h2 class="rv">Preço do almoço em BH</h2>
+        <p class="key rv">O prato feito de R$ 31,95 é a âncora de preço do almoço em Belo Horizonte.</p>
+        <div class="ctx rv">
+          <p><b>O que mostra</b>Quanto custam, em média, os formatos de almoço em BH: prato feito, marmitex, comida a quilo e refeição completa, além do gasto médio com vale-refeição em MG.</p>
+          <p><b>Por que importa</b>É com esses valores que o cliente compara o prato do Cantin, mesmo sem perceber. O prato feito, perto de R$ 32, é o preço de referência do almoço na cidade.</p>
+        </div>
+        <div class="split2 rv">
+          <div><div class="huge" style="font-size:clamp(3.2rem,1.8rem + 4.6vw,6.2rem)">R$ 31,95</div><p style="font-size:1.15rem;margin:.6rem 0 0">prato feito</p></div>
+          <div class="bars" data-bars data-max="39.29">
+            <div class="bar" tabindex="0" data-tt="500 g no quilo · R$ 39,29" data-tip="Preço médio de 500 g de comida a quilo em BH, um prato servido de tamanho comum. É a opção mais cara entre os formatos do dia a dia."><span>500 g no quilo</span><i data-v="39.29"></i><b>R$ 39,29</b></div>
+            <div class="bar" tabindex="0" data-tt="Refeição completa · R$ 37,63" data-tip="Preço médio da refeição completa em BH segundo a ABBT, que inclui prato principal, bebida, sobremesa e café."><span>refeição completa</span><i data-v="37.63"></i><b>R$ 37,63</b></div>
+            <div class="bar" tabindex="0" data-tt="Uso do vale-refeição em MG · R$ 32,98" data-tip="Gasto médio de cada uso do vale-refeição em Minas Gerais (Pluxee, 2025). Mostra quanto o trabalhador com vale-refeição costuma gastar por refeição."><span>uso do vale-refeição em MG</span><i data-v="32.98"></i><b>R$ 32,98</b></div>
+            <div class="bar" tabindex="0" data-tt="Prato feito · R$ 31,95" data-tip="Preço médio do prato feito em BH (arroz, feijão, proteína e acompanhamento), em pesquisa do Mercado Mineiro em 104 restaurantes, set/2026. É a principal referência de preço do almoço."><span>prato feito</span><i class="g" data-v="31.95"></i><b>R$ 31,95</b></div>
+            <div class="bar" tabindex="0" data-tt="Marmitex grande · R$ 28,85" data-tip="Preço médio do marmitex grande em BH. Alternativa mais barata para quem come no trabalho."><span>marmitex grande</span><i data-v="28.85"></i><b>R$ 28,85</b></div>
+            <div class="bar" tabindex="0" data-tt="Marmitex pequeno · R$ 22,16" data-tip="Preço médio do marmitex pequeno em BH. É o piso de preço do almoço pronto na cidade e a referência para uma opção menor ou leve."><span>marmitex pequeno</span><i data-v="22.16"></i><b>R$ 22,16</b></div>
+          </div>
+        </div>
+        <p class="hint">Passe o mouse ou toque em cada barra para ver o que o preço inclui.</p>
+        <p class="src">Fonte: Mercado Mineiro via Diário do Comércio e Metrópoles (set/2026); ABBT; Pluxee (2025).</p>
+      </article>
+
+            <article class="ch" id="c-peso">
+        <h2 class="rv">Peso do almoço na renda</h2>
+        <p class="key rv">Almoçar prato feito todo dia útil consome 44% da renda do operacional e só 9% da do morador.</p>
+        <div class="ctx rv">
+          <p><b>O que mostra</b>Quanto custaria almoçar o prato feito médio de BH em todos os 22 dias úteis do mês, como parte da renda de cada perfil.</p>
+          <p><b>Por que importa</b>Para quem ganha menos, almoçar fora todo dia não cabe no salário: a pessoa depende do vale-refeição, leva marmita ou alterna lugares. Para o morador, o almoço pesa pouco, e o preço deixa de ser o principal critério.</p>
+        </div>
+        <div class="split2 rv">
+          <div>
+            <div class="fig" style="border:0;padding:0"><span class="huge" style="display:block;font-size:clamp(3.4rem,2rem + 4vw,5.6rem)">44%</span><span class="fl">da renda do operacional</span>
+              <div class="more"><div><p><b>O que significa.</b> R$ 702,90 por mês sobre a renda de referência de um caixa de supermercado (R$ 1.613).</p><p><b>Impacto para o Cantin.</b> Esse cliente não consegue almoçar o prato feito médio todo dia com o próprio salário. Ele procura opções mais baratas, como marmitex ou prato menor, e usa o vale-refeição enquanto dura.</p><p class="og">Origem: Cálculo IBMEX.</p></div></div></div>
+            <div class="fig" style="margin-top:2rem"><span class="huge" style="display:block;font-size:clamp(3.4rem,2rem + 4vw,5.6rem)">9%</span><span class="fl">da renda do morador</span>
+              <div class="more"><div><p><b>O que significa.</b> R$ 702,90 sobre a renda mediana do responsável pelo domicílio no Buritis (R$ 8.000). A renda é de 2022 e o preço é de 2026, então o peso real tende a ser um pouco menor.</p><p><b>Impacto para o Cantin.</b> O morador absorve um ticket mais alto. Nele, a decisão passa por qualidade, praticidade e confiança, não por alguns reais de diferença.</p><p class="og">Origem: Cálculo IBMEX.</p></div></div></div>
+          </div>
+          <div>
+            <div class="bars" data-bars data-max="44">
+              <div class="bar" tabindex="0" data-tt="Operacional · 44%" data-tip="Renda de referência R$ 1.613 (caixa de supermercado). Faixa de preço que tende a aceitar: R$ 22 a 29."><span>Operacional</span><i data-v="44"></i><b>44%</b></div>
+              <div class="bar" tabindex="0" data-tt="Administrativo · 34%" data-tip="Renda de referência R$ 2.084 (recepção e administrativo). Faixa de preço que tende a aceitar: R$ 29 a 33."><span>Administrativo</span><i data-v="34"></i><b>34%</b></div>
+              <div class="bar" tabindex="0" data-tt="Docentes e saúde · 23%" data-tip="Renda de referência R$ 3.000 (mediana de saúde e educação em BH). Faixa de preço que tende a aceitar: R$ 32 a 38."><span>Docentes e saúde</span><i class="g" data-v="23"></i><b>23%</b></div>
+              <div class="bar" tabindex="0" data-tt="Servidores · 14%" data-tip="Renda de referência R$ 5.050 (mediana da administração pública em BH). Faixa de preço que tende a aceitar: R$ 32 a 47."><span>Servidores</span><i class="g" data-v="14"></i><b>14%</b></div>
+              <div class="bar" tabindex="0" data-tt="Moradores · 9%" data-tip="Renda de referência R$ 8.000 (mediana do responsável pelo domicílio no Buritis). Faixa de preço que tende a aceitar: R$ 38 a 47."><span>Moradores</span><i class="g" data-v="9"></i><b>9%</b></div>
+            </div>
+            <p class="pill">22 dias x R$ 31,95 = R$ 702,90 por mês</p>
+            <p class="hint">Passe o mouse ou toque nas barras para ver a renda usada em cada conta.</p>
+          </div>
+        </div>
+        <p class="src">Fonte: Mercado Mineiro (set/2026); Novo Caged/MTE; IBGE, Censo 2022. Cálculo IBMEX.</p>
+      </article>
+
+            <article class="ch" id="c-personas">
+        <h2 class="rv">Perfis</h2>
+        <p class="key rv">Perfis-hipótese de quem frequenta ou pode frequentar o Cantin, montados com os dados desta análise.</p>
+        <div class="ctx rv">
+          <p><b>O que são</b>Um perfil resume um tipo de cliente: o que ele resolve ao almoçar no Cantin e o que sente. Os perfis ainda não foram confirmados em entrevista com clientes. A confiança mostra quanta evidência sustenta cada um.</p>
+          <p><b>Por que importa</b>Ajuda a decidir para quem cada ação é feita: o prato do dia para quem tem pressa, o delivery para quem está em casa, o fim de semana para a família. A validação será feita com as perguntas no caixa.</p>
+        </div>
+        <h3 class="h3s rv" style="margin-top:0">Dois perfis já frequentam o Cantin: a rotina e o home office</h3>
+        <div class="pp rv">
+          <div class="p"><h3>Trabalhador Local</h3><p>Mora ou trabalha perto e almoça quase todo dia.</p><p>O que resolve: almoço rápido e previsível.</p><p>O que sente: rotina e "meu lugar".</p><span class="tag">Pico de quinta e sexta · confiança média</span></div>
+          <div class="p"><h3>Morador em home office</h3><p>Renda alta; 54,6% dos lares têm 1 ou 2 pessoas.</p><p>O que resolve: não cozinhar e comer caseiro.</p><p>O que sente: convívio, como em casa.</p><span class="tag">Horário alternativo e delivery · média</span></div>
+        </div>
+        <h3 class="h3s rv">Outros dois dependem de preço e de teste: o trabalhador com vale-refeição e a família</h3>
+        <div class="pp rv">
+          <div class="p h"><h3>Trabalhador com vale-refeição</h3><p>Trabalha nas empresas maiores do entorno (Reitoria do IFMG, Supernosso, comércio) e paga com vale-refeição.</p><p>O que resolve: custo-benefício e saciedade.</p><p>O que valoriza: prato farto, preço justo, rapidez e aceitar o vale-refeição.</p><span class="tag">Hipótese · o vale-refeição dura cerca de 11 dias no mês</span></div>
+          <div class="p h"><h3>Família do Buritis</h3><p>Casais com filhos são 36,7% dos lares.</p><p>O que resolve: folga da cozinha no fim de semana.</p><p>O que sente: programa de família.</p><span class="tag">Domingo e delivery, em teste · baixa</span></div>
+        </div>
+        <p class="hint">O perfil Trabalhador com vale-refeição foi detalhado a partir do dossiê de motivações IBMEX (02/12/2026), pois a apresentação original citava esse perfil sem descrevê-lo.</p>
+        <p class="src">Fonte: dossiê de motivações IBMEX (02/12/2026): kick-off; IBGE, Censo 2022; Pluxee (2024 e 2025); Galunion (2023). Perfis a validar.</p>
+      </article>
+
+            <a class="next" href="#motivacoes" data-open="motivacoes"><small>Próxima seção</small><span>Motivações de consumo</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="motivacoes" aria-label="Motivações de consumo">
+  <div class="band"><svg class="lines" aria-hidden="true"></svg><div class="in">
+    <h1 class="big">Motivações de consumo</h1>
+    <ul><li>3.1 - Escolha e formato;</li><li>3.2 - Substitutos do almoço;</li><li>3.3 - Pratos e dias;</li><li>3.4 - Ações e tempo de almoço.</li></ul>
+  </div></div>
+  <div class="body">
+    <nav class="side" aria-label="Tópicos de Motivações de consumo">
+      <div class="pesq"><p>Pesquisa</p><button type="button" data-about="motivacoes" aria-haspopup="dialog" aria-label="Sobre a pesquisa: saiba mais"><span class="d">Saiba mais</span><span class="m">Sobre a pesquisa</span></button></div>
+      <p>Tópicos</p>
+      <a href="#m-fatores">Fatores de escolha</a>
+      <a href="#m-formatos">Formatos de almoço</a>
+      <a href="#m-substitutos">Substitutos do almoço</a>
+      <a href="#m-pratos">Pratos preferidos</a>
+      <a href="#m-dias">Dias de movimento</a>
+      <a href="#m-jornada">Tempo de almoço</a>
+    </nav>
+    <div>
+                  <article class="ch" id="m-fatores">
+        <h2 class="rv">Fatores de escolha</h2>
+        <p class="key rv">Higiene e atendimento decidem a escolha; o preço funciona como filtro de entrada.</p>
+        <div class="ctx rv">
+          <p><b>O que mostra</b>O fator que mais influencia o consumidor ao escolher um bar ou restaurante, em pesquisa nacional do Sebrae com a Abrasel.</p>
+          <p><b>Por que importa</b>Limpeza aparece em primeiro, à frente do sabor da comida. Qualidade e carinho, que a cliente destacou no kick-off, são esperados. O que faz o cliente novo entrar é perceber higiene e bom atendimento.</p>
+        </div>
+        <div class="split2 rv" style="align-items:center">
+          <svg class="donut" id="donut" viewBox="0 0 200 200" role="img" aria-label="Gráfico de pizza: Limpeza 32.4%, Cordialidade 17%, Ambiente 12.4%, Comida saborosa 10.3%, Preço 7.2%, Outros 20.7%"></svg>
+          <ul class="leg" id="leg"></ul>
+        </div>
+        <p class="hint">Passe o mouse ou toque no gráfico ou na lista para ver o que cada fator significa.</p>
+        <p class="src">Fonte: Sebrae e Abrasel, Hábitos de consumo em bares e restaurantes (Brasil, 24/10/2023). "Outros" reúne os demais fatores.</p>
+      </article>
+
+      <article class="ch" id="m-formatos">
+        <h2 class="rv">Formatos de almoço</h2>
+        <p class="key rv">Quilo e bufê dividem o almoço do trabalhador, que circula por até três restaurantes.</p>
+        <div class="ctx rv">
+          <p><b>O que mostra</b>O formato de restaurante preferido de quem almoça fora em horário de trabalho, e como essas pessoas usam o vale-refeição. Os dados são da Pluxee, com usuários de vale-refeição de todo o Brasil, em 2024.</p>
+          <p><b>Por que importa</b>O trabalhador busca preço previsível e volta sempre aos mesmos poucos lugares. Entrar nessa lista curta é o que garante a frequência. E como o vale-refeição acaba antes do fim do mês, a segunda quinzena é mais sensível a preço.</p>
+        </div>
+        <div class="rv">
+          <div class="seg" data-seg>
+            <div data-w="33" tabindex="0" data-tt="33% · Quilo" data-tip="Um em cada três trabalhadores entrevistados prefere o restaurante por quilo: dá para montar o prato, ajustar a quantidade e controlar o gasto."></div>
+            <div data-w="33" tabindex="0" data-tt="33% · Bufê fixo" data-tip="Outro terço prefere o bufê com preço fixo: come à vontade e sabe exatamente quanto vai pagar. Previsibilidade de custo é o atrativo."></div>
+            <div data-w="19" tabindex="0" data-tt="19% · À la carte" data-tip="Quase um em cada cinco prefere pratos do cardápio servidos à mesa, formato mais próximo do prato do dia."></div>
+            <div data-w="15" tabindex="0" data-tt="15% · Outros" data-tip="Demais formatos citados na pesquisa."></div>
+          </div>
+          <div class="segl"><div style="width:33%"><b>33%</b>Quilo</div><div style="width:33%"><b>33%</b>Bufê fixo</div><div style="width:19%"><b>19%</b>À la carte</div><div style="width:15%"><b>15%</b>Outros</div></div>
+          <p class="hint">Passe o mouse ou toque em cada faixa para ver a explicação.</p>
+        </div>
+        <div class="figs rv">
+          <div class="fig"><span class="n">48%</span><span class="fl">usam até 3 restaurantes</span>
+            <div class="more"><div><p><b>O que significa.</b> Quase metade dos usuários de vale-refeição da Pluxee usa o benefício em, no máximo, três restaurantes diferentes.</p><p><b>Impacto para o Cantin.</b> O trabalhador tem uma lista curta de lugares e volta sempre a eles, para não perder tempo e controlar o gasto. Quem entra nessa lista ganha um cliente frequente; o desafio é ser um dos três.</p><p class="og">Quem: usuários de vale-refeição Pluxee, Brasil, 2024.</p></div></div></div>
+          <div class="fig"><span class="n">38%</span><span class="fl">andam até 3 km pelo vale-refeição</span>
+            <div class="more"><div><p><b>O que significa.</b> 38% dos usuários de vale-refeição se deslocam até 3 km para usar o benefício.</p><p><b>Impacto para o Cantin.</b> A maioria almoça perto do trabalho. No entorno do Cantin, as ladeiras e a avenida encurtam ainda mais o raio a pé. A proximidade é um trunfo: no raio de 200 m, o Cantin é o único restaurante de almoço.</p><p class="og">Quem: usuários de vale-refeição Pluxee, Brasil, 2024.</p></div></div></div>
+          <div class="fig"><span class="n">11 dias</span><span class="fl">duração média do vale-refeição</span>
+            <div class="more"><div><p><b>O que significa.</b> Em média, o saldo do vale-refeição cobre só 11 dias de almoço no mês. No restante, o trabalhador paga do próprio bolso ou leva marmita.</p><p><b>Impacto para o Cantin.</b> Na segunda quinzena, quem paga com vale-refeição fica mais sensível a preço. Uma opção mais barata ou um programa de fidelidade nesse período ajuda a manter a frequência.</p><p class="og">Quem: usuários de vale-refeição Pluxee, Brasil, 2024.</p></div></div></div>
+        </div>
+        <p class="hint">Toque em um número para ver de quem é o dado e o impacto para o Cantin.</p>
+        <p class="src">Fonte: Pluxee, Hábitos de almoço do trabalhador (4.308 usuários, 2024) e dados de uso do vale-refeição (2024).</p>
+      </article>
+
+      <article class="ch" id="m-substitutos">
+        <h2 class="rv">Substitutos do almoço</h2>
+        <p class="key rv">A cantina disputa o almoço com a cozinha de casa e a marmita, não só com restaurantes.</p>
+        <div class="ctx rv">
+          <p><b>O que mostra</b>O que as pessoas fazem quando não almoçam no restaurante: cozinham em casa ou levam marmita. Mostra também por que fazem isso (economia) e como os preços evoluíram.</p>
+          <p><b>Por que importa</b>O concorrente do Cantin no almoço é, muitas vezes, a geladeira de casa. Para ganhar esse cliente, o argumento é comida com gosto caseiro, preço justo e zero esforço.</p>
+        </div>
+        <div class="figs wide rv" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr))">
+          <div class="fig"><span class="n">56% cozinham</span><span class="fl">entre quem trabalha em casa</span>
+            <div class="more"><div><p><b>O que significa.</b> Entre os trabalhadores que estão em casa, 56% preparam a própria refeição, e só 14% pedem delivery com frequência.</p><p><b>Impacto para o Cantin.</b> O delivery de almoço para o morador em home office compete com a cozinha dele. A oferta precisa parecer mais prática que cozinhar, sem perder o gosto de casa.</p><p class="og">Quem: pesquisa Pluxee com mais de 800 consumidores, Brasil, set/2025.</p></div></div></div>
+          <div class="fig"><span class="n">37% levam marmita</span><span class="fl">entre presenciais e híbridos</span>
+            <div class="more"><div><p><b>O que significa.</b> Entre quem trabalha presencialmente ou no modelo híbrido e almoça perto do trabalho, 37% levam comida de casa; 28% preferem restaurante.</p><p><b>Impacto para o Cantin.</b> Há mais gente levando marmita do que almoçando em restaurante. Uma marmita ou prato do dia com preço competitivo disputa esse cliente.</p><p class="og">Quem: pesquisa Pluxee com mais de 800 consumidores, Brasil, set/2025.</p></div></div></div>
+          <div class="fig"><span class="n">3 em cada 4</span><span class="fl">dizem que o vale-refeição não cobre o mês</span>
+            <div class="more"><div><p><b>O que significa.</b> A maioria dos trabalhadores com vale-refeição relata que o benefício não dura o mês inteiro.</p><p><b>Impacto para o Cantin.</b> Parte dos almoços do mês sai do bolso do cliente, e é nesses dias que ele troca o restaurante pela marmita.</p><p class="og">Origem: Pluxee (2024 e 2025).</p></div></div></div>
+          <div class="fig"><span class="n">58% por economia</span><span class="fl">trocam restaurante por marmita</span>
+            <div class="more"><div><p><b>O que significa.</b> Entre quem passou a levar marmita, 58% fizeram isso para economizar.</p><p><b>Impacto para o Cantin.</b> A troca é por dinheiro, não por gosto. Se o Cantin oferecer um preço que compense o esforço de cozinhar e carregar a marmita, parte desse cliente volta.</p><p class="og">Origem: Galunion, via Bloomberg Línea (2026).</p></div></div></div>
+          <div class="fig"><span class="n">+4,57% fora do lar</span><span class="fl">contra +5,81% em casa (IPCA)</span>
+            <div class="more"><div><p><b>O que significa.</b> De janeiro a outubro de 2026, o preço de comer fora subiu 4,57%, menos que o preço da comida comprada para fazer em casa (5,81%).</p><p><b>Impacto para o Cantin.</b> Cozinhar em casa ficou relativamente mais caro. É um argumento a favor do restaurante na comparação com a marmita.</p><p class="og">Origem: IBGE, IPCA, via GiroNews (out/2026).</p></div></div></div>
+          <div class="fig"><span class="n">38,8% fora de casa</span><span class="fl">do gasto com comida em MG</span>
+            <div class="more"><div><p><b>O que significa.</b> Em Minas Gerais, quase 39% do que as famílias gastam com alimentação é com comida fora de casa, acima da média do Brasil.</p><p><b>Impacto para o Cantin.</b> Comer fora já é hábito forte no estado. O mercado existe; o desafio é ser escolhido.</p><p class="og">Origem: IBGE, Pesquisa de Orçamentos Familiares 2017–2018.</p></div></div></div>
+        </div>
+        <p class="hint">Toque em um número para ver de quem é o dado e o impacto para o Cantin.</p>
+        <p class="lead rv">O argumento: comida caseira, preço justo e zero esforço.</p>
+        <p class="src">Fonte: Pluxee (2024 e 2025); Galunion via Bloomberg Línea (2026); IPCA/IBGE via GiroNews (out/2026); IBGE, POF 2017-2018.</p>
+      </article>
+
+      <article class="ch" id="m-pratos">
+        <h2 class="rv">Pratos preferidos</h2>
+        <p class="key rv">O cardápio do Cantin já fala a língua de BH: comida mineira e prato feito.</p>
+        <div class="ctx rv">
+          <p><b>O que mostra</b>O que o belo-horizontino prefere comer, segundo a Belotur e a Prefeitura, e o que mais cresce nos aplicativos de entrega em Minas e em BH.</p>
+          <p><b>Por que importa</b>O cardápio atual (tropeiro, feijoada, parmegiana, grelhados) já coincide com o gosto local. A oportunidade está nos formatos que crescem: marmita e opção saudável.</p>
+        </div>
+        <div class="split2 rv">
+          <div class="fig" style="border:0;padding:0"><span class="huge" style="display:block">77%</span><span class="fl" style="font-size:1.15rem;margin:.6rem 0 0;max-width:16ch;color:var(--text)">dos trabalhadores preferem prato feito</span>
+            <div class="more"><div><p><b>O que significa.</b> Em pesquisa nacional com 816 entrevistas, 77% dos trabalhadores disseram preferir o prato feito: arroz, feijão, uma proteína e acompanhamento.</p><p><b>Impacto para o Cantin.</b> O prato do dia no formato de prato feito é o produto principal do almoço de dia útil.</p><p class="og">Quem: trabalhadores, Brasil (Monitor Mercantil / Correio).</p></div></div></div>
+          <ul class="leg">
+            <li tabindex="0" data-tt="Comida mineira" data-tip="Em pesquisa da Belotur e da Prefeitura com 1.119 moradores de BH, a comida mineira foi a favorita de 50,4%. Em 2025, a Belotur encontrou a mesma preferência em cerca de dois terços do público."><i style="background:var(--gold)"></i>Comida mineira<span style="color:var(--muted)">favorita de 50,4% em BH</span></li>
+            <li tabindex="0" data-tt="Feijão tropeiro" data-tip="É o prato típico mais citado em BH (46,2%) e o que mais representa a cidade. No Cantin, é servido na quarta-feira."><i style="background:var(--gold)"></i>Feijão tropeiro<span style="color:var(--muted)">46,2%; prato de quarta</span></li>
+            <li tabindex="0" data-tt="Marmita" data-tip="Terceira categoria mais pedida no iFood em Minas Gerais, à frente da comida italiana, com 21% mais pedidos em 2024."><i style="background:var(--gold)"></i>Marmita<span style="color:var(--muted)">3ª no iFood MG; +21%</span></li>
+            <li tabindex="0" data-tt="Saudável" data-tip="Na 99Food em BH, a categoria saudável cresceu 650% entre nov/2025 e abr/2026. Uma opção leve no cardápio atende essa demanda."><i style="background:var(--gold)"></i>Saudável<span style="color:var(--muted)">+650% no 99Food BH</span></li>
+          </ul>
+        </div>
+        <p class="hint">Passe o mouse ou toque em cada item da lista para ver o detalhe; toque no 77% para abrir a explicação.</p>
+        <p class="lead rv">Em BH, come-se fora a cada 3 dias.<br>O cardápio atual já coincide com o gosto local.</p>
+        <p class="src">Fonte: Belotur/PBH (2022 e 2025); iFood via Diário do Comércio (2024 e 2025); 99Food BH (2026); Monitor Mercantil/Correio (Brasil, 816 entrevistas).</p>
+      </article>
+
+            <article class="ch" id="m-dias">
+        <h2 class="rv">Dias de movimento</h2>
+        <p class="key rv">Quarta e quinta lideram o presencial; a quarta fraca do Cantin foge do padrão.</p>
+        <div class="ctx rv">
+          <p><b>O que mostra</b>A força de cada dia da semana em três frentes: o almoço presencial pago com vale-refeição (dados nacionais), o delivery (Sudeste) e o movimento percebido no Cantin, segundo a cliente.</p>
+          <p><b>Por que importa</b>No mercado, quarta é o dia de pico do almoço presencial. No Cantin, a quarta é percebida como fraca, e é justamente o dia do tropeiro. O ideal é medir o movimento antes de mudar o cardápio desse dia.</p>
+        </div>
+        <div class="tbl rv" style="max-width:60rem"><table class="cal" id="cal"></table></div>
+        <div class="calk"><span><i class="dot" style="--f:0%"></i>fraca</span><span><i class="dot" style="--f:50%"></i>média</span><span><i class="dot" style="--f:100%"></i>forte</span><span>Sexta: menor volume, maior ticket</span></div>
+        <div class="daybox" id="daybox" aria-live="polite"><b>Escolha um dia</b>Toque no nome de um dia para destacá-lo e ler o resumo. Passe o mouse ou toque em cada símbolo para ver a explicação.</div>
+        <p class="src">Fonte: Pluxee/Abrasel (2025); iFood (Sudeste, 2024 a 2026); Abrasel-MG via Diário do Comércio; kick-off do projeto. Leitura qualitativa IBMEX.</p>
+      </article>
+
+            <article class="ch" id="m-jornada">
+        <h2 class="rv">Tempo de almoço</h2>
+        <p class="key rv">Programar o prato transforma a pausa curta de almoço em motivo para voltar.</p>
+        <div class="ctx rv">
+          <p><b>O que mostra</b>Quatro ações para encaixar o almoço do Cantin na pausa curta de quem trabalha ao redor e, separados delas, os indicadores de mercado sobre tempo e conveniência no almoço.</p>
+          <p><b>Por que importa</b>No entorno, clínicas atendem por agenda, farmácias e supermercado trabalham em escala e a recepção não pode ficar vazia. Quem tem pouco tempo escolhe o lugar onde sabe que vai comer rápido.</p>
+        </div>
+        <div class="steps rv">
+          <div class="st"><em>01</em><h3>Programar</h3><p>Prato fixo por dia, avisado antes.</p><p class="x">Divulgar o prato de cada dia da semana com antecedência, por WhatsApp e cartaz, para o cliente decidir antes de sair.</p></div>
+          <div class="st"><em>02</em><h3>Antecipar</h3><p>Pedido até 11h, retirada sem fila.</p><p class="x">Receber o pedido de manhã e entregar no balcão sem espera, ou levar a pé aos vizinhos mais próximos.</p></div>
+          <div class="st"><em>03</em><h3>Agilizar</h3><p>Prato na mesa em até 5 min.</p><p class="x">Deixar pratos porcionados no pico das 12h às 13h e medir o tempo entre o pedido e o prato na mesa.</p></div>
+          <div class="st"><em>04</em><h3>Estender</h3><p>Almoço até 15h para turnos.</p><p class="x">Atender quem almoça em escala, como farmácias e supermercado, que se espalham entre 11h e 15h.</p></div>
+        </div>
+        <div class="kpis rv">
+          <h3>Indicadores de mercado</h3>
+          <div class="figs">
+            <div class="fig"><span class="n">43 min</span><span class="fl">pausa média</span>
+              <div class="more"><div><p><b>O que significa.</b> Tempo médio de pausa para almoço de quem trabalha presencialmente. Em casa, a pausa média é de 52 minutos.</p><p><b>Impacto para o Cantin.</b> Descontando ida e volta, sobra pouco tempo à mesa. A ordem de grandeza mostra que cada minuto de espera pesa na escolha.</p><p class="og">Quem: pesquisa Sodexo com a Harris Interactive em nove países, incluindo o Brasil (ordem de grandeza).</p></div></div></div>
+            <div class="fig"><span class="n">51%</span><span class="fl">conveniência</span>
+              <div class="more"><div><p><b>O que significa.</b> 51% dos trabalhadores priorizam a conveniência ao escolher onde comer, à frente do hábito e do preço.</p><p><b>Impacto para o Cantin.</b> Estar perto, ser rápido e previsível pesa mais que alguns reais de diferença para metade do público.</p><p class="og">Origem: ABBT, citada pela Pluxee (2024).</p></div></div></div>
+            <div class="fig"><span class="n">48%</span><span class="fl">até 3 lugares</span>
+              <div class="more"><div><p><b>O que significa.</b> Quase metade dos usuários de vale-refeição almoça em, no máximo, três restaurantes. É o mesmo dado do tópico Formatos de almoço.</p><p><b>Impacto para o Cantin.</b> Quem tem pressa volta aos lugares conhecidos. A rapidez ajuda o Cantin a entrar nessa lista curta.</p><p class="og">Quem: usuários de vale-refeição Pluxee, Brasil, 2024.</p></div></div></div>
+            <div class="fig"><span class="n">42%</span><span class="fl">pague e retire</span>
+              <div class="more"><div><p><b>O que significa.</b> Entre quem trabalha presencialmente, 42% apontam a conveniência do pague e retire (take away) como prioridade no almoço, logo depois de preço e descontos.</p><p><b>Impacto para o Cantin.</b> Há demanda por levar o prato pronto. Pedido antecipado com retirada no balcão atende esse cliente.</p><p class="og">Quem: pesquisa Sodexo com a Harris Interactive (trabalhadores presenciais).</p></div></div></div>
+          </div>
+        </div>
+        <p class="hint">As ações e os indicadores são blocos independentes: os números mostram o contexto do mercado, sem uma correspondência direta com cada ação. Toque em um número para ver a explicação.</p>
+        <p class="lead rv">No entorno, rapidez é motivo de escolha.</p>
+        <p class="src">Fonte: Sodexo/Pluxee (jun/2021, ordem de grandeza); Pluxee (2024); Pluxee/Harris (2025); documento de consumidores IBMEX.</p>
+      </article>
+
+      <a class="next" href="#consumidores" data-open="consumidores"><small>Voltar para</small><span>Consumidores</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about-consumidores" role="dialog" aria-modal="true" aria-labelledby="about-consumidores-t" inert>
+  <div class="about-bar"><div><button type="button" data-close>Voltar ao relatório</button><span>Consumidores</span></div></div>
+  <div class="about-in">
+    <p class="eb">Consumidores</p>
+    <h2 id="about-consumidores-t">Sobre a pesquisa</h2>
+        
+        <p class="key">Quem é o consumidor em potencial do Cantin da Mari no novo ponto da Av. Prof. Mário Werneck, e quanto ele pode pagar pelo almoço.</p>
+        <div class="ctx">
+          <p><b>Objetivo</b>Mostrar de onde vem o fluxo de pessoas, quem são os moradores e os trabalhadores do entorno, quanto ganham e quanto tendem a aceitar pagar. Esses números servem de base para o preço, os canais de venda e as próximas etapas do projeto.</p>
+          <p><b>Por que separar moradores e trabalhadores</b>O Buritis é um bairro residencial de renda alta, mas de dia a maior parte dos moradores sai para trabalhar. Quem almoça no salão em dia útil é, principalmente, quem trabalha ou estuda ao redor: o chamado público flutuante.</p>
+        </div>
+        <h3 class="h3s">Como a pesquisa foi feita</h3>
+        <ol class="steps-m">
+          <li><div><h3>Perfil dos moradores</h3><p>Dados do IBGE (Censo 2022) baixados direto das bases oficiais. População, domicílios e renda vêm do recorte exato do bairro. Trabalho e deslocamento vêm da área de ponderação O5, em que 87% dos moradores são do Buritis. Belo Horizonte é usada como comparação.</p></div></li>
+          <li><div><h3>Mapeamento do entorno</h3><p>Contagem dos estabelecimentos ao redor do Cantin no Google Maps e no OpenStreetMap, em 02 e 03/12/2026. A distância considera o caminho real pelas ruas e as ladeiras do bairro (distância "equivalente"), não a linha reta. Foram considerados os 25 negócios a até 400 m equivalentes.</p></div></li>
+          <li><div><h3>Renda de quem trabalha ao redor</h3><p>Para cada negócio vizinho, usamos o salário de contratação em BH da função mais típica de quem trabalha ali (Novo Caged, Ministério do Trabalho). Cada negócio tem o mesmo peso, porque o número de funcionários por empresa não é público.</p></div></li>
+          <li><div><h3>Preço e peso do almoço</h3><p>Preços de referência medidos em BH (Mercado Mineiro, set/2026; ABBT; Pluxee). Com eles, calculamos quanto o almoço de todo dia útil pesa na renda de cada perfil.</p></div></li>
+          <li><div><h3>Perfis</h3><p>Perfis-hipótese montados a partir desses dados, de pesquisas de mercado e da reunião de kick-off com a cliente. Ainda precisam ser confirmados com os próprios clientes.</p></div></li>
+        </ol>
+        <h3 class="h3s">Como ler os números</h3>
+        <div class="legend3">
+          <div><b>Fonte</b><br>Dado publicado por uma instituição (IBGE, Ministério do Trabalho, pesquisas de mercado). A fonte aparece logo abaixo de cada gráfico.</div>
+          <div><b>Cálculo IBMEX</b><br>Conta feita pela equipe a partir de dados com fonte. O método é explicado ao abrir cada indicador.</div>
+          <div><b>A validar</b><br>Hipótese ainda sem medição própria, como os perfis. Não deve ser usada como dado antes de checada em campo.</div>
+        </div>
+        <div class="box"><h3>Como isso ajuda o Cantin</h3><ul>
+          <li>Definir um preço de prato do dia que caiba no bolso de quem almoça ali em dia útil, e uma oferta diferente para o morador.</li>
+          <li>Separar os canais: salão para o trabalhador do entorno; delivery, noite e fim de semana para o morador.</li>
+          <li>Identificar os vizinhos e grandes empregadores que podem virar convênio.</li>
+          <li>Apontar o que ainda precisa ser medido: fluxo diário de pessoas, número de funcionários das empresas âncora e perfil real dos clientes. Para isso, os próximos passos são uma contagem de fluxo em campo e 60 perguntas no caixa em duas semanas.</li>
+        </ul></div>
+        <h3 class="h3s">Fontes desta seção</h3>
+        <ul class="srcs">
+          <li>IBGE. Censo Demográfico 2022: população, rendimento, trabalho e deslocamento.</li>
+          <li>BRASIL. MTE. Novo Caged: admissões por ocupação em BH, 2025–2026 (via Portal Salário).</li>
+          <li>BRASIL. Decreto nº 12.797/2025: salário mínimo de R$ 1.621.</li>
+          <li>INEP. Censo da Educação Superior e Censo Escolar 2024.</li>
+          <li>Mercado Mineiro. Preços de prato feito, marmitex e quilo em BH (set/2026).</li>
+          <li>ABBT. Preço da refeição completa em BH.</li>
+          <li>Pluxee. Gasto médio por uso do vale-refeição em MG (2025).</li>
+          <li>Google Maps e OpenStreetMap. Estabelecimentos e horários no Buritis (dez/2026).</li>
+          <li>IBMEX. Dossiês de público-alvo do Projeto Cantinex (02 e 03/12/2026).</li>
+        </ul>
+      
+    <button type="button" class="about-end" data-close>Voltar ao relatório</button>
+  </div>
+</section>
+<section class="about" id="about-motivacoes" role="dialog" aria-modal="true" aria-labelledby="about-motivacoes-t" inert>
+  <div class="about-bar"><div><button type="button" data-close>Voltar ao relatório</button><span>Motivações de consumo</span></div></div>
+  <div class="about-in">
+    <p class="eb">Motivações de consumo</p>
+    <h2 id="about-motivacoes-t">Sobre a pesquisa</h2>
+        
+        <p class="key">O que leva o cliente a escolher onde almoçar, o que concorre com o restaurante, o que ele quer comer, em que dias e com quanto tempo.</p>
+        <div class="ctx">
+          <p><b>Objetivo</b>Entender as motivações por trás da escolha do almoço para orientar cardápio, atendimento, dias de funcionamento e comunicação do Cantin.</p>
+          <p><b>Como os números devem ser lidos</b>A maior parte vem de pesquisas nacionais ou estaduais com trabalhadores, sobretudo usuários de vale-refeição. Elas mostram tendências do mercado, não medem o cliente do Cantin. Por isso, cada indicador traz quem foi entrevistado.</p>
+        </div>
+        <h3 class="h3s">Como a pesquisa foi feita</h3>
+        <ol class="steps-m">
+          <li><div><h3>Pesquisa em fontes publicadas</h3><p>Levantamento de pesquisas de entidades do setor (Sebrae, Abrasel, ABBT), empresas de benefícios (Pluxee, antiga Sodexo), consultorias (Galunion), plataformas de entrega (iFood, 99Food), Prefeitura e Belotur, e IBGE.</p></div></li>
+          <li><div><h3>Prioridade para BH e Minas</h3><p>Quando existia dado de Belo Horizonte ou de Minas Gerais, ele foi usado. Na falta, usamos o dado nacional e indicamos o recorte.</p></div></li>
+          <li><div><h3>Cruzamento com a realidade do Cantin</h3><p>Os achados de mercado foram comparados com o que a cliente relatou na reunião de kick-off: cardápio, dias mais e menos movimentados e ideias de expansão.</p></div></li>
+          <li><div><h3>Leitura IBMEX</h3><p>Em alguns pontos, como o calendário da semana, a equipe resumiu várias fontes numa leitura qualitativa, indicada como tal.</p></div></li>
+        </ol>
+        <h3 class="h3s">Principais pesquisas usadas</h3>
+        <div class="legend3">
+          <div><b>Sebrae e Abrasel, 2023</b><br>Hábitos de consumo em bares e restaurantes, Brasil. Base dos fatores de escolha.</div>
+          <div><b>Pluxee, 2024</b><br>Entrevistas com 4.308 usuários de vale-refeição em todos os estados, e dados de uso do benefício. Base dos formatos de almoço e da rotina com o vale-refeição.</div>
+          <div><b>Pluxee, set/2025</b><br>Pesquisa com mais de 800 consumidores sobre o almoço no trabalho presencial, híbrido e em casa.</div>
+          <div><b>Sodexo e Harris Interactive</b><br>Pesquisa em nove países, incluindo o Brasil, com 4.800 pessoas, sobre o almoço do trabalhador. Base do tempo de pausa e da preferência por pague e retire.</div>
+          <div><b>Belotur e Prefeitura de BH</b><br>Hábitos gastronômicos do belo-horizontino (1.119 entrevistas em 2022 e 705 em 2025).</div>
+          <div><b>iFood, 99Food e IBGE</b><br>Categorias e dias mais pedidos nos apps, inflação (IPCA) e orçamento das famílias (POF).</div>
+        </div>
+        <div class="box"><h3>Como isso ajuda o Cantin</h3><ul>
+          <li>Mostrar onde investir primeiro: o que mais pesa na escolha do cliente é higiene e atendimento, antes do preço.</li>
+          <li>Entender contra quem o Cantin compete no almoço: não só outros restaurantes, mas a marmita e a cozinha de casa.</li>
+          <li>Confirmar que o cardápio atual conversa com o gosto local e apontar quais dias merecem atenção.</li>
+          <li>Desenhar uma rotina de almoço rápida e previsível, que cabe na pausa curta do trabalhador.</li>
+        </ul></div>
+      
+    <button type="button" class="about-end" data-close>Voltar ao relatório</button>
+  </div>
+</section>
+<div id="tip" role="tooltip" aria-hidden="true"></div>
+
+<script src="../compartilhado/menu.js" data-raiz="../" data-atual="publico-alvo"></script>
+<script src="../compartilhado/rolagem.js"></script>
+<script src="publico-alvo.js"></script>
+</body>
+</html>
