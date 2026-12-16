@@ -374,9 +374,9 @@ const ART = [
     ],
     "icon": "plate",
     "tint": "a",
-    "src": "IBGE — POF 2017–2018",
+    "src": "IBGE — POF 2024–2025",
     "title": "Mineiro gasta mais comendo fora que a média do país",
-    "sub": "a alimentação fora de casa representava 32,8% das despesas com alimentação no Brasil.",
+    "sub": "a alimentação fora de casa representa 32,1% das despesas com alimentação das famílias brasileiras, cerca de R$ 358 por mês.",
     "viz": [
       {
         "type": "bars",
@@ -384,22 +384,22 @@ const ART = [
         "items": [
           {
             "l": "Minas Gerais",
-            "v": 38.83,
-            "txt": "38,83%",
+            "v": 33.7,
+            "txt": "33,7%",
             "hl": true
           },
           {
             "l": "Brasil",
-            "v": 32.8,
-            "txt": "32,8%",
+            "v": 32.1,
+            "txt": "32,1%",
             "gold": true
           }
         ]
       }
     ],
     "text": [
-      "essa parcela atingia 38,83% no estado, acima da média nacional.",
-      "o dado histórico reforça a importância de disputar a preferência de quem já tem o hábito de almoçar fora, especialmente no entorno."
+      "as famílias mineiras gastam, em média, R$ 424,77 por mês com alimentação fora de casa, 33,7% de tudo o que gastam com comida e cerca de 19% a mais, em reais, que a média do país. Almoço e jantar somam R$ 265,40 desse valor. Entre as famílias com renda acima de 25 salários mínimos, a comida fora de casa chega a 47,8% do gasto com alimentação.",
+      "o hábito de almoçar fora continua acima da média nacional e cresce com a renda, o que favorece um bairro de renda alta como o Buritis. O desafio é disputar a preferência de quem já come fora, especialmente no entorno."
     ],
     "recs": [
       "Focar em virar o almoço fixo de quem mora e trabalha no entorno.",
@@ -409,13 +409,13 @@ const ART = [
       "IBGE"
     ],
     "leadSource": {
-      "label": "Segundo a Pesquisa de Orçamentos Familiares do IBGE (2017–2018),",
-      "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/25607-comer-fora-de-casa-consome-um-terco-das-despesas-das-familias-com-alimentacao"
+      "label": "Segundo a Pesquisa de Orçamentos Familiares do IBGE (2024–2025), divulgada em novembro de 2026,",
+      "url": "https://correiodoestado.com.br/economia/2026/11/27/ms-e-o-segundo-lugar-do-brasil-onde-as-familias-mais-gastam-para-comer-fora.html"
     },
     "paragraphSources": [
       {
-        "label": "De acordo com os resultados da POF em Minas Gerais, divulgados pelo Diário do Comércio,",
-        "url": "https://diariodocomercio.com.br/economia/mineiros-usam-2808-da-renda-com-habitacao/"
+        "label": "De acordo com os resultados da POF para Minas Gerais,",
+        "url": "https://bhaz.com.br/noticias/minas-gerais/familias-mineiras-sao-as-que-mais-gastam-com-alimentacao-no-sudeste-revela-ibge/"
       },
       {
         "label": "Para o restaurante,"
@@ -423,14 +423,19 @@ const ART = [
     ],
     "fontes": [
       {
-        "n": "IBGE — Pesquisa de Orçamentos Familiares 2017–2018",
-        "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/25607-comer-fora-de-casa-consome-um-terco-das-despesas-das-familias-com-alimentacao",
-        "d": "Brasil: 32,8% das despesas com alimentação fora do domicílio."
+        "n": "IBGE — Pesquisa de Orçamentos Familiares 2024–2025, via Correio do Estado (nov/2026)",
+        "url": "https://correiodoestado.com.br/economia/2026/11/27/ms-e-o-segundo-lugar-do-brasil-onde-as-familias-mais-gastam-para-comer-fora.html",
+        "d": "Brasil: 32,1% das despesas com alimentação fora do domicílio; média de cerca de R$ 358 por família por mês."
       },
       {
-        "n": "Diário do Comércio — resultados da POF em Minas Gerais (2019)",
-        "url": "https://diariodocomercio.com.br/economia/mineiros-usam-2808-da-renda-com-habitacao/",
-        "d": "MG: 38,83% das despesas com alimentação fora do domicílio."
+        "n": "IBGE — POF 2024–2025 em Minas Gerais, via BHAZ (nov/2026)",
+        "url": "https://bhaz.com.br/noticias/minas-gerais/familias-mineiras-sao-as-que-mais-gastam-com-alimentacao-no-sudeste-revela-ibge/",
+        "d": "MG: R$ 424,77 por mês fora do domicílio, 33,7% da despesa com alimentação; R$ 265,40 em almoço e jantar."
+      },
+      {
+        "n": "Diário do Comércio — gastos das famílias mineiras na POF 2024–2025 (nov/2026)",
+        "url": "https://diariodocomercio.com.br/economia/gastos-familias-mineiras-habitacao/",
+        "d": "MG: famílias com renda acima de 25 salários mínimos destinam 47,8% do gasto com alimentação a refeições fora de casa."
       }
     ]
   },
