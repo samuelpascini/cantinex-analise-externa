@@ -91,63 +91,66 @@ try{if(sessionStorage.getItem('cx-entrada')){sessionStorage.removeItem('cx-entra
 
       <article class="ch" id="c-salarios">
         <h2 class="rv">Renda do trabalhador</h2>
-        <p class="key rv">Quem trabalha no entorno ganha 1,2 salário mínimo, cerca de ¼ da renda do morador.</p>
+        <p class="key rv">Quem trabalha no entorno ganha 1,8 salário mínimo, mas o almoço tem dois bolsos.</p>
         <div class="ctx rv">
-          <p><b>O que mostra</b>O salário de contratação em BH das funções típicas de quem trabalha nos negócios vizinhos ao Cantin: recepção de clínicas, farmácias, escritórios, supermercado e comércio.</p>
-          <p><b>Por que importa</b>É quem almoça no salão em dia útil. Com renda perto de 1,2 salário mínimo, o preço do prato do dia pesa muito na decisão, e o vale-refeição é parte importante do pagamento.</p>
+          <p><b>O que mostra</b>A renda estimada dos cargos de quem trabalha nos negócios vizinhos ao Cantin: da base operacional (balcão, caixa, recepção) à liderança e aos profissionais liberais (dentistas, analistas, farmacêuticos, gerentes e servidores).</p>
+          <p><b>Por que importa</b>São dois públicos no mesmo almoço de dia útil. Para o operacional, o preço do prato do dia pesa muito e o vale-refeição é parte importante do pagamento. Para a liderança, o almoço pesa pouco e a decisão passa por qualidade e rapidez.</p>
         </div>
-        <p class="cap">Salário de admissão em BH, R$ por mês</p>
-        <div class="bars rv" data-bars data-max="5050">
-          <div class="bar" tabindex="0" data-tt="Reitoria do IFMG · R$ 5.050" data-tip="Para a Reitoria do IFMG, usamos a mediana de renda da administração pública em BH (Censo 2022), já que servidores não são contratados pelo Caged. É o maior valor e puxa a média para cima: sem ele, a média cai para R$ 1.858."><span>Reitoria do IFMG</span><i class="g" data-v="5050"></i><b>5.050</b></div>
-          <div class="bar" tabindex="0" data-tt="Assistente adm. · R$ 2.377" data-tip="Função usada para os 3 escritórios e imobiliárias vizinhos e para a UNA."><span>Assistente adm.</span><i data-v="2377"></i><b>2.377</b></div>
-          <div class="bar" tabindex="0" data-tt="Atendente farmácia · R$ 1.798" data-tip="Função usada para as 3 farmácias do entorno, que funcionam das 7h às 23h, com almoço em escala."><span>Atendente farmácia</span><i data-v="1798"></i><b>1.798</b></div>
-          <div class="bar" tabindex="0" data-tt="Recepcionista · R$ 1.792" data-tip="Função usada para as 2 academias, o pet shop e a clínica de terapias."><span>Recepcionista</span><i data-v="1792"></i><b>1.792</b></div>
-          <div class="bar" tabindex="0" data-tt="Recepção consultório · R$ 1.762" data-tip="Função usada para as 4 clínicas odontológicas vizinhas. Quem trabalha ali almoça entre um paciente e outro, em horário irregular."><span>Recepção consultório</span><i data-v="1762"></i><b>1.762</b></div>
-          <div class="bar" tabindex="0" data-tt="Caixa mercado · R$ 1.613" data-tip="Função usada para o Supernosso, um dos maiores empregadores do entorno."><span>Caixa mercado</span><i data-v="1613"></i><b>1.613</b></div>
-          <div class="bar" tabindex="0" data-tt="Balconista · R$ 1.538" data-tip="Função usada para as 2 lojas do entorno."><span>Balconista</span><i data-v="1538"></i><b>1.538</b></div>
-          <div class="bar" tabindex="0" data-tt="Caixa lotérica · R$ 1.489" data-tip="Função usada para a lotérica. É o menor salário de referência do entorno."><span>Caixa lotérica</span><i data-v="1489"></i><b>1.489</b></div>
+        <p class="cap">Renda estimada por cargo em BH, R$ por mês</p>
+        <div class="bars rv" data-bars data-max="7394">
+          <div class="bar" tabindex="0" data-tt="Dentista · R$ 7.394" data-tip="2 por clínica nas 4 clínicas odontológicas. Salário CLT de R$ 5.688 (média do Brasil; o dado de BH é fechado) + 30% por PJ, sociedade e tempo de casa."><span>Dentista</span><i class="g" data-v="7394"></i><b>7.394</b></div>
+          <div class="bar" tabindex="0" data-tt="Analista · R$ 6.884" data-tip="Escritórios e imobiliárias. Analista de projetos em BH: R$ 5.295 + 30%."><span>Analista</span><i class="g" data-v="6884"></i><b>6.884</b></div>
+          <div class="bar" tabindex="0" data-tt="Servidor do IFMG · R$ 6.565" data-tip="Reitoria do IFMG. Mediana da administração pública em BH (R$ 5.050, Censo 2022) + 30%. Os servidores ainda recebem auxílio-alimentação de R$ 1.175 por mês (edital IFMG 2026)."><span>Servidor do IFMG</span><i class="g" data-v="6565"></i><b>6.565</b></div>
+          <div class="bar" tabindex="0" data-tt="Farmacêutico · R$ 6.179" data-tip="Farmácias e laboratório. Farmacêutico clínico em BH: R$ 4.753 + 30%."><span>Farmacêutico</span><i class="g" data-v="6179"></i><b>6.179</b></div>
+          <div class="bar" tabindex="0" data-tt="Fisioterapeuta · R$ 3.936" data-tip="Clínica de terapias e estúdio de pilates. Média de MG: R$ 3.028 + 30%."><span>Fisioterapeuta</span><i class="g" data-v="3936"></i><b>3.936</b></div>
+          <div class="bar" tabindex="0" data-tt="Gerente de loja · R$ 3.926" data-tip="Farmácias, Supernosso, lotérica, oficinas e comércio de rua. Média de Contagem (RMBH): R$ 3.020 + 30%."><span>Gerente de loja</span><i class="g" data-v="3926"></i><b>3.926</b></div>
+          <div class="bar" tabindex="0" data-tt="Assistente adm. · R$ 2.615" data-tip="Escritórios, imobiliárias e UNA. R$ 2.377 + 10%."><span>Assistente adm.</span><i data-v="2615"></i><b>2.615</b></div>
+          <div class="bar" tabindex="0" data-tt="Mecânico/borracheiro · R$ 2.592" data-tip="As 3 oficinas e lojas de pneus. Mecânico em BH (R$ 2.116) e borracheiro em Betim (R$ 2.207) + 20%. O cliente espera o carro de 1 a 2 horas no local."><span>Mecânico/borracheiro</span><i data-v="2592"></i><b>2.592</b></div>
+          <div class="bar" tabindex="0" data-tt="Operador de farmácia · R$ 2.097" data-tip="Vaga da Drogaria Araújo em BH: R$ 1.812 a 2.000 (ago/2026) + 10%."><span>Operador de farmácia</span><i data-v="2097"></i><b>2.097</b></div>
+          <div class="bar" tabindex="0" data-tt="Recepcionista · R$ 1.971" data-tip="Clínicas, academias, pilates, escola de música, oficinas. R$ 1.792 + 10%."><span>Recepcionista</span><i data-v="1971"></i><b>1.971</b></div>
+          <div class="bar" tabindex="0" data-tt="Balconista · R$ 1.692" data-tip="A função mais comum do entorno: lojas, óticas, papelaria, gráficas, lavanderia e materiais elétricos. R$ 1.538 + 10%."><span>Balconista</span><i data-v="1692"></i><b>1.692</b></div>
         </div>
-        <p class="hint">Passe o mouse ou toque em cada barra para ver a qual negócio vizinho ela se refere.</p>
+        <p class="hint">Barras douradas: liderança e profissionais liberais. Barras escuras: operacional e técnico. Passe o mouse ou toque em cada barra para ver de onde vem o valor.</p>
         <div class="figs rv">
-          <div class="fig"><span class="n">R$ 2.017</span><span class="fl">média (1,24 salário mínimo)</span>
-            <div class="more"><div><p><b>O que significa.</b> Média do salário de referência dos 20 negócios vizinhos que não são concorrentes, cada um com o mesmo peso. Dividida pelo salário mínimo de 2026 (R$ 1.621), dá 1,24 salário mínimo.</p><p><b>Impacto para o Cantin.</b> Almoçar o prato feito médio de BH todo dia útil custaria cerca de um terço dessa renda. O trabalhador do entorno é sensível a preço e tende a voltar a poucos lugares que cabem no orçamento.</p><p class="og">Origem: Cálculo IBMEX sobre o Novo Caged. O Caged mede o salário de contratação; quem tem mais tempo de casa ganha um pouco mais.</p></div></div></div>
-          <div class="fig"><span class="n">R$ 1.792</span><span class="fl">mediana (1,11 salário mínimo)</span>
-            <div class="more"><div><p><b>O que significa.</b> Valor do meio: metade dos negócios vizinhos tem salário de referência abaixo disso. A mediana é menor que a média porque a Reitoria do IFMG puxa a média para cima.</p><p><b>Impacto para o Cantin.</b> O trabalhador típico do entorno ganha perto de 1,1 salário mínimo. É esse cliente que o prato do dia precisa atender.</p><p class="og">Origem: Cálculo IBMEX.</p></div></div></div>
-          <div class="fig"><span class="n">¼</span><span class="fl">da renda do morador</span>
-            <div class="more"><div><p><b>O que significa.</b> O trabalhador do entorno (cerca de R$ 2,0 mil) ganha aproximadamente um quarto do rendimento médio do trabalho do morador do Buritis (cerca de R$ 8,5 mil, Censo 2022).</p><p><b>Impacto para o Cantin.</b> São dois públicos com bolsos muito diferentes, em horários e canais diferentes. Uma oferta única de preço não atende bem aos dois.</p><p class="og">Origem: Cálculo IBMEX sobre Novo Caged e Censo 2022.</p></div></div></div>
+          <div class="fig"><span class="n">R$ 2.970</span><span class="fl">média do entorno (1,83 salário mínimo)</span>
+            <div class="more"><div><p><b>O que significa.</b> Média da renda estimada nos 36 negócios vizinhos que não são concorrentes, cada um com o mesmo peso. Em cada negócio, a renda é a média da sua equipe-tipo (por exemplo, numa clínica odontológica: 2 dentistas, 1 técnico e 2 recepcionistas). Dividida pelo salário mínimo de 2026 (R$ 1.621), dá 1,83 salário mínimo.</p><p><b>Impacto para o Cantin.</b> A média esconde dois bolsos diferentes. O cardápio precisa de um prato do dia que caiba na renda da base e de uma opção de ticket maior para a liderança.</p><p class="og">Origem: Cálculo IBMEX. Salário de admissão (Novo Caged via Portal Salário), vagas de empresas do entorno e edital do IFMG, com acréscimo de 10% (operacional), 20% (técnico) e 30% (liderança e liberais) para tempo de casa, comissão, PJ e pró-labore, que o Caged não registra. Sem o acréscimo, a média é R$ 2.460.</p></div></div></div>
+          <div class="fig"><span class="n">R$ 1.949</span><span class="fl">base operacional (1,2 salário mínimo)</span>
+            <div class="more"><div><p><b>O que significa.</b> Renda média de caixas, balconistas, recepcionistas e atendentes, que são a maioria de quem almoça no entorno todos os dias.</p><p><b>Impacto para o Cantin.</b> Um prato feito todo dia útil (22 × R$ 31,95 = R$ 703) leva 36% dessa renda. É esse cliente que o prato do dia precisa atender.</p><p class="og">Origem: Cálculo IBMEX.</p></div></div></div>
+          <div class="fig"><span class="n">R$ 5.257</span><span class="fl">liderança e liberais (3,2 salários mínimos)</span>
+            <div class="more"><div><p><b>O que significa.</b> Renda média de dentistas, fisioterapeutas, farmacêuticos, analistas, corretores, gerentes e servidores do entorno.</p><p><b>Impacto para o Cantin.</b> O mesmo prato feito todo dia leva só 13% dessa renda. Aqui pesam qualidade, rapidez e um executivo de ticket maior. Os servidores do IFMG ainda recebem auxílio-alimentação de R$ 1.175 por mês, o que reforça o convênio com a Reitoria.</p><p class="og">Origem: Cálculo IBMEX; edital IFMG 2026.</p></div></div></div>
         </div>
-        <p class="src">Fonte: Novo Caged/MTE via Portal Salário (admissão em BH, 2025 e 2026); IBGE, Censo 2022. Salário mínimo de R$ 1.621. Cálculo IBMEX.</p>
+        <p class="src">Fonte: Novo Caged/MTE via Portal Salário (2025 e 2026); vagas Drogaria Araújo, Smart Fit e Grupo Pulsa (2026); edital IFMG 2026; IBGE, Censo 2022. Salário mínimo de R$ 1.621. Acréscimo e equipes-tipo: cálculo IBMEX.</p>
       </article>
 
       <article class="ch" id="c-empresas">
         <h2 class="rv">Empresas vizinhas</h2>
-        <p class="key rv">Saúde lidera o entorno: um em cada cinco vizinhos é clínica, quatro delas de odontologia.</p>
+        <p class="key rv">O Cantin está no meio de uma rua comercial: 41 vizinhos, quase todos a menos de um minuto a pé.</p>
         <div class="ctx rv">
           <p><b>O que mostra</b>Que tipo de negócio existe a até 400 m equivalentes do Cantin, considerando as ladeiras e o caminho real pelas ruas, e em que horário esses vizinhos funcionam.</p>
           <p><b>Por que importa</b>Esses negócios são a clientela de dia útil e os candidatos a convênio. O tipo de negócio diz como cada um almoça: clínicas têm horário irregular, farmácias e supermercado trabalham em escala.</p>
         </div>
         <div class="split2 rv">
-          <div><div class="huge">25</div><p style="font-size:1.15rem;margin:.4rem 0 0">vizinhos</p><p class="fl" style="margin-top:.6rem;max-width:26ch">Estabelecimentos a até 400 m equivalentes. No raio mais próximo, de até 200 m, o Cantin é o único restaurante de almoço.</p></div>
+          <div><div class="huge">41</div><p style="font-size:1.15rem;margin:.4rem 0 0">vizinhos</p><p class="fl" style="margin-top:.6rem;max-width:26ch">Estabelecimentos a até 400 m equivalentes. São 3 concorrentes para 38 vizinhos, e no raio de até 200 m o Cantin é o único restaurante de almoço.</p></div>
           <div>
             <div class="bars" data-bars data-max="20">
-              <div class="bar" tabindex="0" data-tt="Saúde · 20%" data-tip="5 dos 25 vizinhos: 4 clínicas odontológicas e 1 clínica de terapias. Quem trabalha ali almoça entre pacientes, em horário irregular. Encaixam pedido antecipado, retirada rápida e entrega na clínica."><span>Saúde</span><i class="g" data-v="20"></i><b>20%</b></div>
-              <div class="bar" tabindex="0" data-tt="Farmácias e varejo · 12%" data-tip="Inclui as farmácias, abertas das 7h às 23h, e o varejo do entorno. Com equipe em escala, o almoço se espalha entre 11h e 15h."><span>Farmácias e varejo</span><i data-v="12"></i><b>12%</b></div>
-              <div class="bar" tabindex="0" data-tt="Escritórios · 12%" data-tip="Escritórios e imobiliárias. Rotina administrativa, com horário de almoço mais previsível."><span>Escritórios</span><i data-v="12"></i><b>12%</b></div>
+              <div class="bar" tabindex="0" data-tt="Varejo · 20%" data-tip="8 dos 41 vizinhos: Supernosso, lojas, duas óticas, papelaria e informática, Casa Limpa e Central Buritis. Equipes pequenas, com balconista como função mais comum."><span>Varejo</span><i class="g" data-v="20"></i><b>20%</b></div>
+              <div class="bar" tabindex="0" data-tt="Saúde · 17%" data-tip="7 dos 41 vizinhos: 4 clínicas odontológicas, clínica de terapias, estúdio de pilates e fisioterapia e Laboratório Lustosa. Quem trabalha ali almoça entre pacientes, em horário irregular. Encaixam pedido antecipado, retirada rápida e entrega na clínica."><span>Saúde</span><i data-v="17"></i><b>17%</b></div>
+              <div class="bar" tabindex="0" data-tt="Serviços · 17%" data-tip="7 dos 41 vizinhos: 3 escritórios e imobiliárias, lavanderia, 2 gráficas e assistência técnica de eletrônica. Rotina de horário comercial, com almoço mais previsível."><span>Serviços</span><i data-v="17"></i><b>17%</b></div>
             </div>
-            <p class="fl" style="margin:1rem 0 0" tabindex="0" data-tt="Concorrentes e outros" data-tip="Concorrentes: negócios de alimentação a até 400 m, todos na faixa de 200 a 400 m (como Lanche Rapidinho e Subway). Outros: academias, salão e barbearia, UNA, Reitoria do IFMG, pet shop e lotérica.">Concorrentes 12%; outros 24%.</p>
+            <p class="fl" style="margin:1rem 0 0" tabindex="0" data-tt="Concorrentes e outros" data-tip="Concorrentes (3): negócios de alimentação a até 400 m, todos na faixa de 200 a 400 m (Lanche Rapidinho, Subway e Parada do Açaí). Outros (16): 3 farmácias, 3 oficinas e lojas de pneus, UNA, Reitoria do IFMG, escola de música, 2 academias, salão e barbearia, 2 pet shops e lotérica.">Concorrentes 7%; outros 39%.</p>
           </div>
         </div>
         <p class="hint">Passe o mouse ou toque nas barras para ver quem está em cada grupo.</p>
         <h3 class="h3s rv">Horário dos vizinhos</h3>
         <div class="figs rv">
-          <div class="fig"><span class="n">91%</span><span class="fl">abrem no almoço</span>
-            <div class="more"><div><p><b>O que significa.</b> Dos 22 vizinhos que não são concorrentes, 91% estão abertos no almoço de dia útil.</p><p><b>Impacto para o Cantin.</b> Quase todo o entorno está trabalhando na hora do almoço: é a base de clientes de segunda a sexta.</p></div></div></div>
-          <div class="fig"><span class="n">50%</span><span class="fl">no sábado</span>
-            <div class="more"><div><p><b>O que significa.</b> Metade dos vizinhos funciona no sábado entre 12h e 13h.</p><p><b>Impacto para o Cantin.</b> Dá base para testar o almoço de sábado, com público de quem trabalha ao redor.</p></div></div></div>
-          <div class="fig"><span class="n">27%</span><span class="fl">depois das 19h30</span>
-            <div class="more"><div><p><b>O que significa.</b> Abertos à noite: as farmácias, o Supernosso, a academia e a barbearia.</p><p><b>Impacto para o Cantin.</b> O movimento de vizinhos à noite é pequeno. Uma eventual operação noturna depende mais do delivery para moradores do que do entorno.</p></div></div></div>
+          <div class="fig"><span class="n">95%</span><span class="fl">abrem no almoço</span>
+            <div class="more"><div><p><b>O que significa.</b> Dos 38 vizinhos que não são concorrentes, 95% estão abertos no almoço de dia útil.</p><p><b>Impacto para o Cantin.</b> Quase todo o entorno está trabalhando na hora do almoço: é a base de clientes de segunda a sexta.</p></div></div></div>
+          <div class="fig"><span class="n">45%</span><span class="fl">no sábado</span>
+            <div class="more"><div><p><b>O que significa.</b> Quase metade dos vizinhos funciona no sábado ao meio-dia.</p><p><b>Impacto para o Cantin.</b> Dá base para testar o almoço de sábado, com público de quem trabalha ao redor.</p></div></div></div>
+          <div class="fig"><span class="n">21%</span><span class="fl">depois das 19h30</span>
+            <div class="more"><div><p><b>O que significa.</b> Abertos à noite: as farmácias, o Supernosso, a academia, a barbearia, o estúdio de pilates e a escola de música.</p><p><b>Impacto para o Cantin.</b> O movimento de vizinhos à noite é pequeno. Uma eventual operação noturna depende mais do delivery para moradores do que do entorno.</p></div></div></div>
         </div>
-        <p class="src">Fonte: Google Maps e OpenStreetMap, contagem IBMEX (até 400 m equivalentes); horários publicados. Consulta em 02 e 03/12/2026.</p>
+        <p class="src">Fonte: Google Maps e OpenStreetMap, contagem IBMEX (até 400 m equivalentes); horários publicados. Consulta em 02 e 03/12/2026, com conferência no Street View em 17/12/2026. Distância dos lugares incluídos em 17/12: estimada pela dos vizinhos do mesmo lado da avenida.</p>
       </article>
 
             <article class="ch" id="c-renda">
@@ -417,8 +420,8 @@ try{if(sessionStorage.getItem('cx-entrada')){sessionStorage.removeItem('cx-entra
         <h3 class="h3s">Como a pesquisa foi feita</h3>
         <ol class="steps-m">
           <li><div><h3>Perfil dos moradores</h3><p>Dados do IBGE (Censo 2022) baixados direto das bases oficiais. População, domicílios e renda vêm do recorte exato do bairro. Trabalho e deslocamento vêm da área de ponderação O5, em que 87% dos moradores são do Buritis. Belo Horizonte é usada como comparação.</p></div></li>
-          <li><div><h3>Mapeamento do entorno</h3><p>Contagem dos estabelecimentos ao redor do Cantin no Google Maps e no OpenStreetMap, em 02 e 03/12/2026. A distância considera o caminho real pelas ruas e as ladeiras do bairro (distância "equivalente"), não a linha reta. Foram considerados os 25 negócios a até 400 m equivalentes.</p></div></li>
-          <li><div><h3>Renda de quem trabalha ao redor</h3><p>Para cada negócio vizinho, usamos o salário de contratação em BH da função mais típica de quem trabalha ali (Novo Caged, Ministério do Trabalho). Cada negócio tem o mesmo peso, porque o número de funcionários por empresa não é público.</p></div></li>
+          <li><div><h3>Mapeamento do entorno</h3><p>Contagem dos estabelecimentos ao redor do Cantin no Google Maps e no OpenStreetMap, em 02 e 03/12/2026, conferida no Street View em 17/12/2026, quando entraram 16 negócios que a busca automática não tinha trazido. A distância considera o caminho real pelas ruas e as ladeiras do bairro (distância "equivalente"), não a linha reta. Foram considerados os 41 negócios a até 400 m equivalentes.</p></div></li>
+          <li><div><h3>Renda de quem trabalha ao redor</h3><p>Para cada negócio vizinho, montamos uma equipe-tipo com a base operacional, os técnicos e a liderança ou os profissionais liberais. O salário de cada cargo vem do Novo Caged (Ministério do Trabalho, via Portal Salário), de vagas abertas por empresas do entorno e do edital do IFMG. Como o Caged registra só o salário de contratação com carteira, somamos 10% no operacional, 20% nos técnicos e 30% na liderança e nos liberais, para cobrir tempo de casa, comissão, PJ e pró-labore. Cada negócio tem o mesmo peso, porque o número de funcionários por empresa não é público.</p></div></li>
           <li><div><h3>Preço e peso do almoço</h3><p>Preços de referência medidos em BH (Mercado Mineiro, set/2026; ABBT; Pluxee). Com eles, calculamos quanto o almoço de todo dia útil pesa na renda de cada perfil.</p></div></li>
           <li><div><h3>Perfis</h3><p>Perfis-hipótese montados a partir desses dados, de pesquisas de mercado e da reunião de kick-off com a cliente. Ainda precisam ser confirmados com os próprios clientes.</p></div></li>
         </ol>
@@ -443,8 +446,10 @@ try{if(sessionStorage.getItem('cx-entrada')){sessionStorage.removeItem('cx-entra
           <li>Mercado Mineiro. Preços de prato feito, marmitex e quilo em BH (set/2026).</li>
           <li>ABBT. Preço da refeição completa em BH.</li>
           <li>Pluxee. Gasto médio por uso do vale-refeição em MG (2025).</li>
-          <li>Google Maps e OpenStreetMap. Estabelecimentos e horários no Buritis (dez/2026).</li>
-          <li>IBMEX. Dossiês de público-alvo do Projeto Cantinex (02 e 03/12/2026).</li>
+          <li>Vagas publicadas por Drogaria Araújo (Solutudo, ago/2026), Smart Fit (Indeed, dez/2026) e Grupo Pulsa (Infojobs, jun/2026) em BH.</li>
+          <li>IFMG. Edital de concurso para técnico-administrativo em educação (2026): vencimento e auxílio-alimentação.</li>
+          <li>Google Maps e OpenStreetMap. Estabelecimentos e horários no Buritis (dez/2026), com conferência no Street View em 17/12/2026.</li>
+          <li>IBMEX. Dossiês de público-alvo do Projeto Cantinex (02 e 03/12/2026) e atualização do entorno (17/12/2026).</li>
         </ul>
       
     <button type="button" class="about-end" data-close>Voltar ao relatório</button>
